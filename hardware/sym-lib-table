@@ -1,0 +1,4 @@
+(sym_lib_table
+	(version 7)
+	(lib (name "CubeSat_OBC")(type "KiCad")(uri "${KIPRJMOD}/Libraries/Symbols/CubeSat_OBC.kicad_sym")(options "")(descr "Project symbols: CY15B104Q-LHXI F-RAM, BAT54 SOT-23"))
+)

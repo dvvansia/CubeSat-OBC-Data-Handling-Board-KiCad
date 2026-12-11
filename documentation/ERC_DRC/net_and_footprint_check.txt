@@ -1,0 +1,485 @@
+PIN-TO-NET CHECK (expected from datasheets / MCU pin allocation vs kicad-cli netlist)
+  C301.1   expected OSC_IN           netlist OSC_IN           OK
+  C302.1   expected OSC_OUT          netlist OSC_OUT          OK
+  C303.1   expected LSE_IN           netlist LSE_IN           OK
+  C304.1   expected LSE_OUT          netlist LSE_OUT          OK
+  C305.1   expected NRST             netlist NRST             OK
+  C501.1   expected RTC_X1           netlist RTC_X1           OK
+  C502.1   expected RTC_X2           netlist RTC_X2           OK
+  C504.1   expected RTC_VBAT         netlist RTC_VBAT         OK
+  C504.2   expected GND              netlist GND              OK
+  D101.1   expected VIN_FUSED        netlist VIN_FUSED        OK
+  D101.2   expected GND              netlist GND              OK
+  D401.1   expected CARD_DETECT      netlist CARD_DETECT      OK
+  D401.2   expected GND              netlist GND              OK
+  D501.1   expected VBAT_CHG         netlist VBAT_CHG         OK
+  D501.2   expected (no connect)     netlist (no connect)     OK
+  D501.3   expected RTC_VBAT         netlist RTC_VBAT         OK
+  D601.1   expected CAN_H            netlist CAN_H            OK
+  D601.2   expected CAN_L            netlist CAN_L            OK
+  D601.3   expected GND              netlist GND              OK
+  F101.1   expected VIN_CONN         netlist VIN_CONN         OK
+  F101.2   expected VIN_FUSED        netlist VIN_FUSED        OK
+  FB101.1  expected +5V_IN           netlist +5V_IN           OK
+  FB101.2  expected VIN_BUCK         netlist VIN_BUCK         OK
+  FB201.1  expected +3V3_MAIN        netlist +3V3_MAIN        OK
+  FB201.2  expected VDDA             netlist VDDA             OK
+  J101.1   expected VIN_CONN         netlist VIN_CONN         OK
+  J101.2   expected GND              netlist GND              OK
+  J401.1   expected SD_DAT1_2        netlist SD_DAT1_2        OK
+  J401.10  expected GND              netlist GND              OK
+  J401.11  expected GND              netlist GND              OK
+  J401.2   expected SD_CS            netlist SD_CS            OK
+  J401.3   expected SD_MOSI          netlist SD_MOSI          OK
+  J401.4   expected +3V3_MAIN        netlist +3V3_MAIN        OK
+  J401.5   expected SD_SCK           netlist SD_SCK           OK
+  J401.6   expected GND              netlist GND              OK
+  J401.7   expected SD_MISO          netlist SD_MISO          OK
+  J401.8   expected SD_DAT1          netlist SD_DAT1          OK
+  J401.9   expected CARD_DETECT      netlist CARD_DETECT      OK
+  J601.1   expected CAN_H            netlist CAN_H            OK
+  J601.2   expected CAN_L            netlist CAN_L            OK
+  J601.3   expected GND              netlist GND              OK
+  J601.MP  expected (no connect)     netlist (no connect)     OK
+  J602.1   expected CAN_H            netlist CAN_H            OK
+  J602.2   expected CAN_L            netlist CAN_L            OK
+  J602.3   expected GND              netlist GND              OK
+  J602.MP  expected (no connect)     netlist (no connect)     OK
+  J603.A1  expected GND              netlist GND              OK
+  J603.A12 expected GND              netlist GND              OK
+  J603.A4  expected USB_VBUS         netlist USB_VBUS         OK
+  J603.A5  expected USB_CC1          netlist USB_CC1          OK
+  J603.A6  expected USB_DP           netlist USB_DP           OK
+  J603.A7  expected USB_DM           netlist USB_DM           OK
+  J603.A8  expected (no connect)     netlist (no connect)     OK
+  J603.A9  expected USB_VBUS         netlist USB_VBUS         OK
+  J603.B1  expected GND              netlist GND              OK
+  J603.B12 expected GND              netlist GND              OK
+  J603.B4  expected USB_VBUS         netlist USB_VBUS         OK
+  J603.B5  expected USB_CC2          netlist USB_CC2          OK
+  J603.B6  expected USB_DP           netlist USB_DP           OK
+  J603.B7  expected USB_DM           netlist USB_DM           OK
+  J603.B8  expected (no connect)     netlist (no connect)     OK
+  J603.B9  expected USB_VBUS         netlist USB_VBUS         OK
+  J603.S1  expected USB_SHIELD       netlist USB_SHIELD       OK
+  J604.1   expected GND              netlist GND              OK
+  J604.2   expected (no connect)     netlist (no connect)     OK
+  J604.3   expected (no connect)     netlist (no connect)     OK
+  J604.4   expected UART_RX_C        netlist UART_RX_C        OK
+  J604.5   expected UART_TX_C        netlist UART_TX_C        OK
+  J604.6   expected (no connect)     netlist (no connect)     OK
+  J701.1   expected +3V3_MAIN        netlist +3V3_MAIN        OK
+  J701.10  expected NRST             netlist NRST             OK
+  J701.2   expected SWDIO            netlist SWDIO            OK
+  J701.3   expected GND              netlist GND              OK
+  J701.4   expected SWCLK            netlist SWCLK            OK
+  J701.5   expected GND              netlist GND              OK
+  J701.6   expected SWO              netlist SWO              OK
+  J701.7   expected (no connect)     netlist (no connect)     OK
+  J701.8   expected (no connect)     netlist (no connect)     OK
+  J701.9   expected GND              netlist GND              OK
+  J702.1   expected GND              netlist GND              OK
+  J702.2   expected DBG_UART_TX      netlist DBG_UART_TX      OK
+  J702.3   expected DBG_UART_RX      netlist DBG_UART_RX      OK
+  J801.1   expected SENS_3V3         netlist SENS_3V3         OK
+  J801.2   expected SENSOR_SCL       netlist SENSOR_SCL       OK
+  J801.3   expected GND              netlist GND              OK
+  J801.4   expected SENSOR_SDA       netlist SENSOR_SDA       OK
+  J801.5   expected SENSOR_INT_MAG   netlist SENSOR_INT_MAG   OK
+  J801.6   expected GND              netlist GND              OK
+  J801.MP  expected (no connect)     netlist (no connect)     OK
+  J802.1   expected SENS_3V3         netlist SENS_3V3         OK
+  J802.10  expected SENSOR_CS_ACC    netlist SENSOR_CS_ACC    OK
+  J802.11  expected SENSOR_CS_GYRO   netlist SENSOR_CS_GYRO   OK
+  J802.12  expected SENSOR_INT_IMU1  netlist SENSOR_INT_IMU1  OK
+  J802.13  expected SENSOR_INT_IMU2  netlist SENSOR_INT_IMU2  OK
+  J802.14  expected SENSOR_INT_TEMP  netlist SENSOR_INT_TEMP  OK
+  J802.15  expected GND              netlist GND              OK
+  J802.2   expected GND              netlist GND              OK
+  J802.3   expected SENSOR_SCL       netlist SENSOR_SCL       OK
+  J802.4   expected SENSOR_SDA       netlist SENSOR_SDA       OK
+  J802.5   expected GND              netlist GND              OK
+  J802.6   expected SENSOR_SPI_SCK   netlist SENSOR_SPI_SCK   OK
+  J802.7   expected SENSOR_SPI_MOSI  netlist SENSOR_SPI_MOSI  OK
+  J802.8   expected SENSOR_SPI_MISO  netlist SENSOR_SPI_MISO  OK
+  J802.9   expected GND              netlist GND              OK
+  J802.MP  expected (no connect)     netlist (no connect)     OK
+  J901.1   expected +3V3_MAIN        netlist +3V3_MAIN        OK
+  J901.10  expected CAN_L            netlist CAN_L            OK
+  J901.11  expected EXP_GPIO1_C      netlist EXP_GPIO1_C      OK
+  J901.12  expected EXP_GPIO2_C      netlist EXP_GPIO2_C      OK
+  J901.13  expected EXP_GPIO3_C      netlist EXP_GPIO3_C      OK
+  J901.14  expected GND              netlist GND              OK
+  J901.15  expected GND              netlist GND              OK
+  J901.16  expected GND              netlist GND              OK
+  J901.17  expected +5V_EXP          netlist +5V_EXP          OK
+  J901.18  expected +5V_EXP          netlist +5V_EXP          OK
+  J901.19  expected GND              netlist GND              OK
+  J901.2   expected +3V3_MAIN        netlist +3V3_MAIN        OK
+  J901.20  expected GND              netlist GND              OK
+  J901.3   expected GND              netlist GND              OK
+  J901.4   expected GND              netlist GND              OK
+  J901.5   expected EXP_UART_TX_C    netlist EXP_UART_TX_C    OK
+  J901.6   expected EXP_UART_RX_C    netlist EXP_UART_RX_C    OK
+  J901.7   expected SENSOR_SCL       netlist SENSOR_SCL       OK
+  J901.8   expected SENSOR_SDA       netlist SENSOR_SDA       OK
+  J901.9   expected CAN_H            netlist CAN_H            OK
+  JP501.1  expected RTC_INT          netlist RTC_INT          OK
+  JP501.2  expected RTC_SQW          netlist RTC_SQW          OK
+  JP601.1  expected CAN_TERM         netlist CAN_TERM         OK
+  JP601.2  expected CAN_L            netlist CAN_L            OK
+  JP701.1  expected +3V3_MAIN        netlist +3V3_MAIN        OK
+  JP701.2  expected BOOT0            netlist BOOT0            OK
+  JP801.1  expected +3V3_MAIN        netlist +3V3_MAIN        OK
+  JP801.2  expected SENS_3V3         netlist SENS_3V3         OK
+  JP901.1  expected +5V_IN           netlist +5V_IN           OK
+  JP901.2  expected +5V_EXP          netlist +5V_EXP          OK
+  L101.1   expected SW_NODE          netlist SW_NODE          OK
+  L101.2   expected +3V3_MAIN        netlist +3V3_MAIN        OK
+  Q101.1   expected Q101_GATE        netlist Q101_GATE        OK
+  Q101.2   expected +5V_IN           netlist +5V_IN           OK
+  Q101.3   expected VIN_FUSED        netlist VIN_FUSED        OK
+  R101.1   expected Q101_GATE        netlist Q101_GATE        OK
+  R101.2   expected GND              netlist GND              OK
+  R102.1   expected VIN_BUCK         netlist VIN_BUCK         OK
+  R102.2   expected BUCK_EN          netlist BUCK_EN          OK
+  R104.1   expected +3V3_MAIN        netlist +3V3_MAIN        OK
+  R104.2   expected PGOOD_3V3        netlist PGOOD_3V3        OK
+  R105.1   expected +5V_IN           netlist +5V_IN           OK
+  R105.2   expected VIN_SENSE        netlist VIN_SENSE        OK
+  R106.1   expected VIN_SENSE        netlist VIN_SENSE        OK
+  R106.2   expected GND              netlist GND              OK
+  R201.1   expected BOOT0            netlist BOOT0            OK
+  R201.2   expected GND              netlist GND              OK
+  R401.2   expected FRAM_CS          netlist FRAM_CS          OK
+  R402.2   expected FRAM_HOLD        netlist FRAM_HOLD        OK
+  R403.2   expected FRAM_WP          netlist FRAM_WP          OK
+  R404.2   expected SD_CS            netlist SD_CS            OK
+  R405.2   expected SD_MOSI          netlist SD_MOSI          OK
+  R406.2   expected SD_MISO          netlist SD_MISO          OK
+  R407.2   expected SD_DAT1_2        netlist SD_DAT1_2        OK
+  R408.2   expected SD_DAT1          netlist SD_DAT1          OK
+  R411.2   expected CARD_DETECT      netlist CARD_DETECT      OK
+  R501.1   expected +3V3_MAIN        netlist +3V3_MAIN        OK
+  R501.2   expected VBAT_CHG         netlist VBAT_CHG         OK
+  R502.2   expected RTC_SCL          netlist RTC_SCL          OK
+  R503.2   expected RTC_SDA          netlist RTC_SDA          OK
+  R504.2   expected RTC_INT          netlist RTC_INT          OK
+  R601.1   expected CAN_H            netlist CAN_H            OK
+  R601.2   expected CAN_TERM         netlist CAN_TERM         OK
+  R602.1   expected USB_CC1          netlist USB_CC1          OK
+  R602.2   expected GND              netlist GND              OK
+  R603.1   expected USB_CC2          netlist USB_CC2          OK
+  R603.2   expected GND              netlist GND              OK
+  R604.1   expected USB_VBUS         netlist USB_VBUS         OK
+  R604.2   expected USB_VBUS_SENSE   netlist USB_VBUS_SENSE   OK
+  R605.1   expected USB_VBUS_SENSE   netlist USB_VBUS_SENSE   OK
+  R605.2   expected GND              netlist GND              OK
+  R607.1   expected UART_TX          netlist UART_TX          OK
+  R607.2   expected UART_TX_C        netlist UART_TX_C        OK
+  R608.1   expected UART_RX_C        netlist UART_RX_C        OK
+  R608.2   expected UART_RX          netlist UART_RX          OK
+  R801.2   expected SENSOR_SCL       netlist SENSOR_SCL       OK
+  R802.2   expected SENSOR_SDA       netlist SENSOR_SDA       OK
+  R901.1   expected EXP_GPIO1        netlist EXP_GPIO1        OK
+  R902.1   expected EXP_GPIO2        netlist EXP_GPIO2        OK
+  R903.1   expected EXP_GPIO3        netlist EXP_GPIO3        OK
+  R905.1   expected EXP_UART_TX      netlist EXP_UART_TX      OK
+  R906.2   expected EXP_UART_RX      netlist EXP_UART_RX      OK
+  SW301.1  expected NRST             netlist NRST             OK
+  SW301.2  expected GND              netlist GND              OK
+  U101.1   expected GND              netlist GND              OK
+  U101.2   expected VIN_BUCK         netlist VIN_BUCK         OK
+  U101.3   expected BUCK_EN          netlist BUCK_EN          OK
+  U101.4   expected GND              netlist GND              OK
+  U101.5   expected GND              netlist GND              OK
+  U101.6   expected +3V3_MAIN        netlist +3V3_MAIN        OK
+  U101.7   expected SW_NODE          netlist SW_NODE          OK
+  U101.8   expected PGOOD_3V3        netlist PGOOD_3V3        OK
+  U101.9   expected GND              netlist GND              OK
+  U201.1   expected +3V3_MAIN        netlist +3V3_MAIN        OK
+  U201.10  expected VIN_SENSE        netlist VIN_SENSE        OK
+  U201.11  expected EXP_GPIO1        netlist EXP_GPIO1        OK
+  U201.12  expected GND              netlist GND              OK
+  U201.13  expected VDDA             netlist VDDA             OK
+  U201.14  expected RTC_INT          netlist RTC_INT          OK
+  U201.15  expected RTC_SQW          netlist RTC_SQW          OK
+  U201.16  expected UART_TX          netlist UART_TX          OK
+  U201.17  expected UART_RX          netlist UART_RX          OK
+  U201.18  expected GND              netlist GND              OK
+  U201.19  expected +3V3_MAIN        netlist +3V3_MAIN        OK
+  U201.2   expected CARD_DETECT      netlist CARD_DETECT      OK
+  U201.20  expected SD_CS            netlist SD_CS            OK
+  U201.21  expected SD_SCK           netlist SD_SCK           OK
+  U201.22  expected SD_MISO          netlist SD_MISO          OK
+  U201.23  expected SD_MOSI          netlist SD_MOSI          OK
+  U201.24  expected DBG_UART_TX      netlist DBG_UART_TX      OK
+  U201.25  expected DBG_UART_RX      netlist DBG_UART_RX      OK
+  U201.26  expected SENSOR_CS_ACC    netlist SENSOR_CS_ACC    OK
+  U201.27  expected SENSOR_CS_GYRO   netlist SENSOR_CS_GYRO   OK
+  U201.28  expected FRAM_WP          netlist FRAM_WP          OK
+  U201.29  expected SENSOR_SCL       netlist SENSOR_SCL       OK
+  U201.3   expected LSE_IN           netlist LSE_IN           OK
+  U201.30  expected SENSOR_SDA       netlist SENSOR_SDA       OK
+  U201.31  expected GND              netlist GND              OK
+  U201.32  expected +3V3_MAIN        netlist +3V3_MAIN        OK
+  U201.33  expected FRAM_CS          netlist FRAM_CS          OK
+  U201.34  expected FRAM_SCK         netlist FRAM_SCK         OK
+  U201.35  expected FRAM_MISO        netlist FRAM_MISO        OK
+  U201.36  expected FRAM_MOSI        netlist FRAM_MOSI        OK
+  U201.37  expected SENSOR_INT_MAG   netlist SENSOR_INT_MAG   OK
+  U201.38  expected SENSOR_INT_IMU1  netlist SENSOR_INT_IMU1  OK
+  U201.39  expected SENSOR_INT_IMU2  netlist SENSOR_INT_IMU2  OK
+  U201.4   expected LSE_OUT          netlist LSE_OUT          OK
+  U201.40  expected SENSOR_INT_TEMP  netlist SENSOR_INT_TEMP  OK
+  U201.41  expected EXP_GPIO2        netlist EXP_GPIO2        OK
+  U201.42  expected USB_VBUS_SENSE   netlist USB_VBUS_SENSE   OK
+  U201.43  expected EXP_GPIO3        netlist EXP_GPIO3        OK
+  U201.44  expected USB_DM           netlist USB_DM           OK
+  U201.45  expected USB_DP           netlist USB_DP           OK
+  U201.46  expected SWDIO            netlist SWDIO            OK
+  U201.47  expected GND              netlist GND              OK
+  U201.48  expected +3V3_MAIN        netlist +3V3_MAIN        OK
+  U201.49  expected SWCLK            netlist SWCLK            OK
+  U201.5   expected OSC_IN           netlist OSC_IN           OK
+  U201.50  expected FRAM_HOLD        netlist FRAM_HOLD        OK
+  U201.51  expected SENSOR_SPI_SCK   netlist SENSOR_SPI_SCK   OK
+  U201.52  expected SENSOR_SPI_MISO  netlist SENSOR_SPI_MISO  OK
+  U201.53  expected SENSOR_SPI_MOSI  netlist SENSOR_SPI_MOSI  OK
+  U201.54  expected PGOOD_3V3        netlist PGOOD_3V3        OK
+  U201.55  expected SWO              netlist SWO              OK
+  U201.56  expected LED_STATUS       netlist LED_STATUS       OK
+  U201.57  expected LED_FAULT        netlist LED_FAULT        OK
+  U201.58  expected RTC_SCL          netlist RTC_SCL          OK
+  U201.59  expected RTC_SDA          netlist RTC_SDA          OK
+  U201.6   expected OSC_OUT          netlist OSC_OUT          OK
+  U201.60  expected BOOT0            netlist BOOT0            OK
+  U201.61  expected CAN_RX           netlist CAN_RX           OK
+  U201.62  expected CAN_TX           netlist CAN_TX           OK
+  U201.63  expected GND              netlist GND              OK
+  U201.64  expected +3V3_MAIN        netlist +3V3_MAIN        OK
+  U201.7   expected NRST             netlist NRST             OK
+  U201.8   expected EXP_UART_RX      netlist EXP_UART_RX      OK
+  U201.9   expected EXP_UART_TX      netlist EXP_UART_TX      OK
+  U401.1   expected FRAM_CS          netlist FRAM_CS          OK
+  U401.2   expected FRAM_MISO        netlist FRAM_MISO        OK
+  U401.3   expected FRAM_WP          netlist FRAM_WP          OK
+  U401.4   expected GND              netlist GND              OK
+  U401.5   expected FRAM_MOSI        netlist FRAM_MOSI        OK
+  U401.6   expected FRAM_SCK         netlist FRAM_SCK         OK
+  U401.7   expected FRAM_HOLD        netlist FRAM_HOLD        OK
+  U401.8   expected +3V3_MAIN        netlist +3V3_MAIN        OK
+  U402.1   expected SD_SCK           netlist SD_SCK           OK
+  U402.10  expected (no connect)     netlist (no connect)     OK
+  U402.2   expected SD_MOSI          netlist SD_MOSI          OK
+  U402.3   expected GND              netlist GND              OK
+  U402.4   expected SD_MISO          netlist SD_MISO          OK
+  U402.5   expected SD_CS            netlist SD_CS            OK
+  U402.6   expected (no connect)     netlist (no connect)     OK
+  U402.7   expected (no connect)     netlist (no connect)     OK
+  U402.8   expected GND              netlist GND              OK
+  U402.9   expected (no connect)     netlist (no connect)     OK
+  U501.1   expected RTC_X1           netlist RTC_X1           OK
+  U501.2   expected RTC_X2           netlist RTC_X2           OK
+  U501.3   expected RTC_VBAT         netlist RTC_VBAT         OK
+  U501.4   expected GND              netlist GND              OK
+  U501.5   expected RTC_SDA          netlist RTC_SDA          OK
+  U501.6   expected RTC_SCL          netlist RTC_SCL          OK
+  U501.7   expected RTC_INT          netlist RTC_INT          OK
+  U501.8   expected +3V3_MAIN        netlist +3V3_MAIN        OK
+  U601.1   expected CAN_TX           netlist CAN_TX           OK
+  U601.2   expected GND              netlist GND              OK
+  U601.3   expected +3V3_MAIN        netlist +3V3_MAIN        OK
+  U601.4   expected CAN_RX           netlist CAN_RX           OK
+  U601.5   expected (no connect)     netlist (no connect)     OK
+  U601.6   expected CAN_L            netlist CAN_L            OK
+  U601.7   expected CAN_H            netlist CAN_H            OK
+  U601.8   expected (no connect)     netlist (no connect)     OK
+  U603.1   expected USB_DP           netlist USB_DP           OK
+  U603.2   expected GND              netlist GND              OK
+  U603.3   expected USB_DM           netlist USB_DM           OK
+  U603.4   expected USB_DM           netlist USB_DM           OK
+  U603.5   expected USB_VBUS         netlist USB_VBUS         OK
+  U603.6   expected USB_DP           netlist USB_DP           OK
+  U801.1   expected SENSOR_SCL       netlist SENSOR_SCL       OK
+  U801.10  expected (no connect)     netlist (no connect)     OK
+  U801.2   expected SENSOR_SDA       netlist SENSOR_SDA       OK
+  U801.3   expected GND              netlist GND              OK
+  U801.4   expected SENSOR_INT_MAG   netlist SENSOR_INT_MAG   OK
+  U801.5   expected SENSOR_SPI_SCK   netlist SENSOR_SPI_SCK   OK
+  U801.6   expected (no connect)     netlist (no connect)     OK
+  U801.7   expected (no connect)     netlist (no connect)     OK
+  U801.8   expected GND              netlist GND              OK
+  U801.9   expected (no connect)     netlist (no connect)     OK
+  U802.1   expected SENSOR_SPI_MOSI  netlist SENSOR_SPI_MOSI  OK
+  U802.10  expected (no connect)     netlist (no connect)     OK
+  U802.2   expected SENSOR_SPI_MISO  netlist SENSOR_SPI_MISO  OK
+  U802.3   expected GND              netlist GND              OK
+  U802.4   expected SENSOR_CS_ACC    netlist SENSOR_CS_ACC    OK
+  U802.5   expected SENSOR_CS_GYRO   netlist SENSOR_CS_GYRO   OK
+  U802.6   expected (no connect)     netlist (no connect)     OK
+  U802.7   expected (no connect)     netlist (no connect)     OK
+  U802.8   expected GND              netlist GND              OK
+  U802.9   expected (no connect)     netlist (no connect)     OK
+  U803.1   expected SENSOR_INT_IMU1  netlist SENSOR_INT_IMU1  OK
+  U803.10  expected (no connect)     netlist (no connect)     OK
+  U803.2   expected SENSOR_INT_IMU2  netlist SENSOR_INT_IMU2  OK
+  U803.3   expected GND              netlist GND              OK
+  U803.4   expected SENSOR_INT_TEMP  netlist SENSOR_INT_TEMP  OK
+  U803.5   expected (no connect)     netlist (no connect)     OK
+  U803.6   expected (no connect)     netlist (no connect)     OK
+  U803.7   expected (no connect)     netlist (no connect)     OK
+  U803.8   expected GND              netlist GND              OK
+  U803.9   expected (no connect)     netlist (no connect)     OK
+  Y301.1   expected OSC_IN           netlist OSC_IN           OK
+  Y301.2   expected GND              netlist GND              OK
+  Y301.3   expected OSC_OUT          netlist OSC_OUT          OK
+  Y301.4   expected GND              netlist GND              OK
+  Y302.1   expected LSE_IN           netlist LSE_IN           OK
+  Y302.2   expected LSE_OUT          netlist LSE_OUT          OK
+  Y501.1   expected RTC_X2           netlist RTC_X2           OK
+  Y501.2   expected RTC_X1           netlist RTC_X1           OK
+pins checked: 340 -> ALL OK
+nets: 88, single-pin nets: none
+
+SYMBOL-PIN vs FOOTPRINT-PAD and FOOTPRINT-FILTER CHECK
+  C101   Capacitor_SMD:C_1206_3216Metric                                        pins 2   pads 2   OK
+  C102   Capacitor_SMD:C_0603_1608Metric                                        pins 2   pads 2   OK
+  C103   Capacitor_SMD:C_1206_3216Metric                                        pins 2   pads 2   OK
+  C104   Capacitor_SMD:C_0603_1608Metric                                        pins 2   pads 2   OK
+  C105   Capacitor_SMD:C_1206_3216Metric                                        pins 2   pads 2   OK
+  C106   Capacitor_SMD:C_1206_3216Metric                                        pins 2   pads 2   OK
+  C107   Capacitor_SMD:C_0603_1608Metric                                        pins 2   pads 2   OK
+  C110   Capacitor_SMD:C_0603_1608Metric                                        pins 2   pads 2   OK
+  D101   Diode_SMD:D_SMA                                                        pins 2   pads 2   OK
+  D102   LED_SMD:LED_0805_2012Metric                                            pins 2   pads 2   OK
+  F101   Fuse:Fuse_1812_4532Metric                                              pins 2   pads 2   OK
+  FB101  Inductor_SMD:L_0603_1608Metric                                         pins 2   pads 2   OK
+  J101   Connector_JST:JST_XH_B2B-XH-A_1x02_P2.50mm_Vertical                    pins 2   pads 2   OK
+  L101   Inductor_SMD:L_Bourns-SRN4018                                          pins 2   pads 2   OK
+  Q101   Package_TO_SOT_SMD:SOT-23                                              pins 3   pads 3   OK
+  R101   Resistor_SMD:R_0603_1608Metric                                         pins 2   pads 2   OK
+  R102   Resistor_SMD:R_0603_1608Metric                                         pins 2   pads 2   OK
+  R103   Resistor_SMD:R_0603_1608Metric                                         pins 2   pads 2   OK
+  R104   Resistor_SMD:R_0603_1608Metric                                         pins 2   pads 2   OK
+  R105   Resistor_SMD:R_0603_1608Metric                                         pins 2   pads 2   OK
+  R106   Resistor_SMD:R_0603_1608Metric                                         pins 2   pads 2   OK
+  TP101  TestPoint:TestPoint_Pad_D1.5mm                                         pins 1   pads 1   OK
+  TP102  TestPoint:TestPoint_Pad_D1.5mm                                         pins 1   pads 1   OK
+  TP103  TestPoint:TestPoint_Pad_D1.5mm                                         pins 1   pads 1   OK
+  U101   Package_SON:WSON-8-1EP_2x2mm_P0.5mm_EP0.9x1.6mm_ThermalVias            pins 9   pads 9   OK
+  C201   Capacitor_SMD:C_0603_1608Metric                                        pins 2   pads 2   OK
+  C202   Capacitor_SMD:C_0603_1608Metric                                        pins 2   pads 2   OK
+  C203   Capacitor_SMD:C_0603_1608Metric                                        pins 2   pads 2   OK
+  C204   Capacitor_SMD:C_0805_2012Metric                                        pins 2   pads 2   OK
+  C205   Capacitor_SMD:C_0603_1608Metric                                        pins 2   pads 2   OK
+  C206   Capacitor_SMD:C_0603_1608Metric                                        pins 2   pads 2   OK
+  C207   Capacitor_SMD:C_0603_1608Metric                                        pins 2   pads 2   OK
+  C208   Capacitor_SMD:C_0603_1608Metric                                        pins 2   pads 2   OK
+  D201   LED_SMD:LED_0805_2012Metric                                            pins 2   pads 2   OK
+  D202   LED_SMD:LED_0805_2012Metric                                            pins 2   pads 2   OK
+  FB201  Inductor_SMD:L_0603_1608Metric                                         pins 2   pads 2   OK
+  R201   Resistor_SMD:R_0603_1608Metric                                         pins 2   pads 2   OK
+  R209   Resistor_SMD:R_0603_1608Metric                                         pins 2   pads 2   OK
+  R210   Resistor_SMD:R_0603_1608Metric                                         pins 2   pads 2   OK
+  U201   Package_QFP:LQFP-64_10x10mm_P0.5mm                                     pins 64  pads 64  OK
+  C301   Capacitor_SMD:C_0603_1608Metric                                        pins 2   pads 2   OK
+  C302   Capacitor_SMD:C_0603_1608Metric                                        pins 2   pads 2   OK
+  C303   Capacitor_SMD:C_0603_1608Metric                                        pins 2   pads 2   OK
+  C304   Capacitor_SMD:C_0603_1608Metric                                        pins 2   pads 2   OK
+  C305   Capacitor_SMD:C_0603_1608Metric                                        pins 2   pads 2   OK
+  SW301  Button_Switch_SMD:SW_SPST_PTS810                                       pins 2   pads 2   OK
+  TP301  TestPoint:TestPoint_Pad_D1.5mm                                         pins 1   pads 1   OK
+  Y301   Crystal:Crystal_SMD_3225-4Pin_3.2x2.5mm                                pins 4   pads 4   OK
+  Y302   Crystal:Crystal_SMD_3215-2Pin_3.2x1.5mm                                pins 2   pads 2   OK
+  C401   Capacitor_SMD:C_0603_1608Metric                                        pins 2   pads 2   OK
+  C402   Capacitor_SMD:C_0603_1608Metric                                        pins 2   pads 2   OK
+  C403   Capacitor_SMD:C_1206_3216Metric                                        pins 2   pads 2   OK
+  C404   Capacitor_SMD:C_0603_1608Metric                                        pins 2   pads 2   OK
+  D401   Package_SON:Texas_DPY0002A_0.6x1mm_P0.65mm                             pins 2   pads 2   OK
+  J401   Connector_Card:microSD_HC_Molex_104031-0811                            pins 11  pads 11  OK
+  R401   Resistor_SMD:R_0603_1608Metric                                         pins 2   pads 2   OK
+  R402   Resistor_SMD:R_0603_1608Metric                                         pins 2   pads 2   OK
+  R403   Resistor_SMD:R_0603_1608Metric                                         pins 2   pads 2   OK
+  R404   Resistor_SMD:R_0603_1608Metric                                         pins 2   pads 2   OK
+  R405   Resistor_SMD:R_0603_1608Metric                                         pins 2   pads 2   OK
+  R406   Resistor_SMD:R_0603_1608Metric                                         pins 2   pads 2   OK
+  R407   Resistor_SMD:R_0603_1608Metric                                         pins 2   pads 2   OK
+  R408   Resistor_SMD:R_0603_1608Metric                                         pins 2   pads 2   OK
+  R411   Resistor_SMD:R_0603_1608Metric                                         pins 2   pads 2   OK
+  TP401  TestPoint:TestPoint_Pad_D1.5mm                                         pins 1   pads 1   OK
+  TP402  TestPoint:TestPoint_Pad_D1.5mm                                         pins 1   pads 1   OK
+  TP403  TestPoint:TestPoint_Pad_D1.5mm                                         pins 1   pads 1   OK
+  TP404  TestPoint:TestPoint_Pad_D1.5mm                                         pins 1   pads 1   OK
+  U401   CubeSat_OBC:Infineon_TDFN-8_5x6mm_P1.27mm                              pins 8   pads 8   OK
+  U402   Package_SON:USON-10_2.5x1.0mm_P0.5mm                                   pins 10  pads 10  OK
+  C501   Capacitor_SMD:C_0603_1608Metric                                        pins 2   pads 2   OK
+  C502   Capacitor_SMD:C_0603_1608Metric                                        pins 2   pads 2   OK
+  C503   Capacitor_SMD:C_0603_1608Metric                                        pins 2   pads 2   OK
+  C504   CubeSat_OBC:KEMET_FT_Radial_D11.5mm_P5.08mm                            pins 2   pads 2   OK
+  C505   Capacitor_SMD:C_0603_1608Metric                                        pins 2   pads 2   OK
+  D501   Package_TO_SOT_SMD:SOT-23                                              pins 3   pads 3   OK
+  JP501  Jumper:SolderJumper-2_P1.3mm_Open_RoundedPad1.0x1.5mm                  pins 2   pads 2   OK
+  R501   Resistor_SMD:R_0603_1608Metric                                         pins 2   pads 2   OK
+  R502   Resistor_SMD:R_0603_1608Metric                                         pins 2   pads 2   OK
+  R503   Resistor_SMD:R_0603_1608Metric                                         pins 2   pads 2   OK
+  R504   Resistor_SMD:R_0603_1608Metric                                         pins 2   pads 2   OK
+  TP501  TestPoint:TestPoint_Pad_D1.5mm                                         pins 1   pads 1   OK
+  TP502  TestPoint:TestPoint_Pad_D1.5mm                                         pins 1   pads 1   OK
+  U501   Package_SO:SOIC-8_3.9x4.9mm_P1.27mm                                    pins 8   pads 8   OK
+  Y501   Crystal:Crystal_SMD_3215-2Pin_3.2x1.5mm                                pins 2   pads 2   OK
+  C601   Capacitor_SMD:C_0603_1608Metric                                        pins 2   pads 2   OK
+  C602   Capacitor_SMD:C_0603_1608Metric                                        pins 2   pads 2   OK
+  C603   Capacitor_SMD:C_0603_1608Metric                                        pins 2   pads 2   OK
+  C605   Capacitor_SMD:C_0603_1608Metric                                        pins 2   pads 2   OK
+  D601   Package_TO_SOT_SMD:SOT-23                                              pins 3   pads 3   OK
+  J601   Connector_JST:JST_GH_BM03B-GHS-TBT_1x03-1MP_P1.25mm_Vertical           pins 4   pads 4   OK
+  J602   Connector_JST:JST_GH_BM03B-GHS-TBT_1x03-1MP_P1.25mm_Vertical           pins 4   pads 4   OK
+  J603   Connector_USB:USB_C_Receptacle_GCT_USB4105-xx-A_16P_TopMnt_Horizontal  pins 17  pads 17  OK
+  J604   Connector_PinHeader_2.54mm:PinHeader_1x06_P2.54mm_Vertical             pins 6   pads 6   OK
+  JP601  Connector_PinHeader_2.54mm:PinHeader_1x02_P2.54mm_Vertical             pins 2   pads 2   OK
+  R601   Resistor_SMD:R_1206_3216Metric                                         pins 2   pads 2   OK
+  R602   Resistor_SMD:R_0603_1608Metric                                         pins 2   pads 2   OK
+  R603   Resistor_SMD:R_0603_1608Metric                                         pins 2   pads 2   OK
+  R604   Resistor_SMD:R_0603_1608Metric                                         pins 2   pads 2   OK
+  R605   Resistor_SMD:R_0603_1608Metric                                         pins 2   pads 2   OK
+  R606   Resistor_SMD:R_0603_1608Metric                                         pins 2   pads 2   OK
+  R607   Resistor_SMD:R_0603_1608Metric                                         pins 2   pads 2   OK
+  R608   Resistor_SMD:R_0603_1608Metric                                         pins 2   pads 2   OK
+  TP601  TestPoint:TestPoint_Pad_D1.5mm                                         pins 1   pads 1   OK
+  TP602  TestPoint:TestPoint_Pad_D1.5mm                                         pins 1   pads 1   OK
+  TP603  TestPoint:TestPoint_Pad_D1.5mm                                         pins 1   pads 1   OK
+  U601   Package_SO:SOIC-8_3.9x4.9mm_P1.27mm                                    pins 8   pads 8   OK
+  U603   Package_TO_SOT_SMD:SOT-23-6                                            pins 6   pads 6   OK
+  J701   Connector_PinHeader_1.27mm:PinHeader_2x05_P1.27mm_Vertical_SMD         pins 10  pads 10  OK
+  J702   Connector_PinHeader_2.54mm:PinHeader_1x03_P2.54mm_Vertical             pins 3   pads 3   OK
+  JP701  Connector_PinHeader_2.54mm:PinHeader_1x02_P2.54mm_Vertical             pins 2   pads 2   OK
+  TP701  TestPoint:TestPoint_Pad_D1.5mm                                         pins 1   pads 1   OK
+  TP702  TestPoint:TestPoint_Pad_D1.5mm                                         pins 1   pads 1   OK
+  TP703  TestPoint:TestPoint_Pad_D1.5mm                                         pins 1   pads 1   OK
+  C801   Capacitor_SMD:C_1206_3216Metric                                        pins 2   pads 2   OK
+  C802   Capacitor_SMD:C_0603_1608Metric                                        pins 2   pads 2   OK
+  J801   Connector_JST:JST_GH_BM06B-GHS-TBT_1x06-1MP_P1.25mm_Vertical           pins 7   pads 7   OK
+  J802   Connector_JST:JST_GH_BM15B-GHS-TBT_1x15-1MP_P1.25mm_Vertical           pins 16  pads 16  OK
+  JP801  Jumper:SolderJumper-2_P1.3mm_Bridged_RoundedPad1.0x1.5mm               pins 2   pads 2   OK
+  R801   Resistor_SMD:R_0603_1608Metric                                         pins 2   pads 2   OK
+  R802   Resistor_SMD:R_0603_1608Metric                                         pins 2   pads 2   OK
+  TP801  TestPoint:TestPoint_Pad_D1.5mm                                         pins 1   pads 1   OK
+  TP802  TestPoint:TestPoint_Pad_D1.5mm                                         pins 1   pads 1   OK
+  TP803  TestPoint:TestPoint_Pad_D1.5mm                                         pins 1   pads 1   OK
+  TP804  TestPoint:TestPoint_Pad_D1.5mm                                         pins 1   pads 1   OK
+  U801   Package_SON:USON-10_2.5x1.0mm_P0.5mm                                   pins 10  pads 10  OK
+  U802   Package_SON:USON-10_2.5x1.0mm_P0.5mm                                   pins 10  pads 10  OK
+  U803   Package_SON:USON-10_2.5x1.0mm_P0.5mm                                   pins 10  pads 10  OK
+  H901   MountingHole:MountingHole_3.2mm_M3                                     pins 0   pads 0   OK
+  H902   MountingHole:MountingHole_3.2mm_M3                                     pins 0   pads 0   OK
+  H903   MountingHole:MountingHole_3.2mm_M3                                     pins 0   pads 0   OK
+  H904   MountingHole:MountingHole_3.2mm_M3                                     pins 0   pads 0   OK
+  J901   Connector_PinHeader_2.54mm:PinHeader_2x10_P2.54mm_Vertical             pins 20  pads 20  OK
+  JP901  Jumper:SolderJumper-2_P1.3mm_Open_RoundedPad1.0x1.5mm                  pins 2   pads 2   OK
+  R901   Resistor_SMD:R_0603_1608Metric                                         pins 2   pads 2   OK
+  R902   Resistor_SMD:R_0603_1608Metric                                         pins 2   pads 2   OK
+  R903   Resistor_SMD:R_0603_1608Metric                                         pins 2   pads 2   OK
+  R905   Resistor_SMD:R_0603_1608Metric                                         pins 2   pads 2   OK
+  R906   Resistor_SMD:R_0603_1608Metric                                         pins 2   pads 2   OK
+components checked: 139 -> ALL OK

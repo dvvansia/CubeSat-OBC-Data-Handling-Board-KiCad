@@ -1,0 +1,1190 @@
+(kicad_sch
+	(version 20250114)
+	(generator "eeschema")
+	(generator_version "9.0")
+	(uuid "a31a9cfa-d6c9-589c-9caa-007f46a38d8a")
+	(paper "A3")
+	(title_block
+		(title "OBC - 03 CLOCK_RESET")
+		(date "2026-12-11")
+		(rev "1.0")
+		(company "Educational design - NOT flight qualified")
+		(comment 1 "Sheet 03 CLOCK_RESET")
+		(comment 2 "Parent: ROOT (CubeSat_OBC.kicad_sch)")
+	)
+	(lib_symbols
+		(symbol "Connector:TestPoint"
+			(pin_numbers
+				(hide yes)
+			)
+			(pin_names
+				(offset 0.762)
+				(hide yes)
+			)
+			(exclude_from_sim no)
+			(in_bom yes)
+			(on_board yes)
+			(property "Reference" "TP"
+				(at 0 6.858 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Value" "TestPoint"
+				(at 0 5.08 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Footprint" ""
+				(at 5.08 0 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(hide yes)
+				)
+			)
+			(property "Datasheet" "~"
+				(at 5.08 0 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(hide yes)
+				)
+			)
+			(property "Description" "test point"
+				(at 0 0 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(hide yes)
+				)
+			)
+			(property "ki_keywords" "test point tp"
+				(at 0 0 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(hide yes)
+				)
+			)
+			(property "ki_fp_filters" "Pin* Test*"
+				(at 0 0 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(hide yes)
+				)
+			)
+			(symbol "TestPoint_0_1"
+				(circle
+					(center 0 3.302)
+					(radius 0.762)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+			)
+			(symbol "TestPoint_1_1"
+				(pin passive line
+					(at 0 0 90)
+					(length 2.54)
+					(name "1"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "1"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+			)
+			(embedded_fonts no)
+		)
+		(symbol "Device:C"
+			(pin_numbers
+				(hide yes)
+			)
+			(pin_names
+				(offset 0.254)
+			)
+			(exclude_from_sim no)
+			(in_bom yes)
+			(on_board yes)
+			(property "Reference" "C"
+				(at 0.635 2.54 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(justify left)
+				)
+			)
+			(property "Value" "C"
+				(at 0.635 -2.54 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(justify left)
+				)
+			)
+			(property "Footprint" ""
+				(at 0.9652 -3.81 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(hide yes)
+				)
+			)
+			(property "Datasheet" "~"
+				(at 0 0 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(hide yes)
+				)
+			)
+			(property "Description" "Unpolarized capacitor"
+				(at 0 0 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(hide yes)
+				)
+			)
+			(property "ki_keywords" "cap capacitor"
+				(at 0 0 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(hide yes)
+				)
+			)
+			(property "ki_fp_filters" "C_*"
+				(at 0 0 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(hide yes)
+				)
+			)
+			(symbol "C_0_1"
+				(polyline
+					(pts
+						(xy -2.032 0.762)
+						(xy 2.032 0.762)
+					)
+					(stroke
+						(width 0.508)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy -2.032 -0.762)
+						(xy 2.032 -0.762)
+					)
+					(stroke
+						(width 0.508)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+			)
+			(symbol "C_1_1"
+				(pin passive line
+					(at 0 3.81 270)
+					(length 2.794)
+					(name "~"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "1"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at 0 -3.81 90)
+					(length 2.794)
+					(name "~"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "2"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+			)
+			(embedded_fonts no)
+		)
+		(symbol "Device:Crystal"
+			(pin_numbers
+				(hide yes)
+			)
+			(pin_names
+				(offset 1.016)
+				(hide yes)
+			)
+			(exclude_from_sim no)
+			(in_bom yes)
+			(on_board yes)
+			(property "Reference" "Y"
+				(at 0 3.81 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Value" "Crystal"
+				(at 0 -3.81 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Footprint" ""
+				(at 0 0 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(hide yes)
+				)
+			)
+			(property "Datasheet" "~"
+				(at 0 0 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(hide yes)
+				)
+			)
+			(property "Description" "Two pin crystal"
+				(at 0 0 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(hide yes)
+				)
+			)
+			(property "ki_keywords" "quartz ceramic resonator oscillator"
+				(at 0 0 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(hide yes)
+				)
+			)
+			(property "ki_fp_filters" "Crystal*"
+				(at 0 0 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(hide yes)
+				)
+			)
+			(symbol "Crystal_0_1"
+				(polyline
+					(pts
+						(xy -2.54 0)
+						(xy -1.905 0)
+					)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy -1.905 -1.27)
+						(xy -1.905 1.27)
+					)
+					(stroke
+						(width 0.508)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(rectangle
+					(start -1.143 2.54)
+					(end 1.143 -2.54)
+					(stroke
+						(width 0.3048)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy 1.905 -1.27)
+						(xy 1.905 1.27)
+					)
+					(stroke
+						(width 0.508)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy 2.54 0)
+						(xy 1.905 0)
+					)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+			)
+			(symbol "Crystal_1_1"
+				(pin passive line
+					(at -3.81 0 0)
+					(length 1.27)
+					(name "1"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "1"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at 3.81 0 180)
+					(length 1.27)
+					(name "2"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "2"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+			)
+			(embedded_fonts no)
+		)
+		(symbol "Device:Crystal_GND24"
+			(pin_names
+				(offset 1.016)
+				(hide yes)
+			)
+			(exclude_from_sim no)
+			(in_bom yes)
+			(on_board yes)
+			(property "Reference" "Y"
+				(at 3.175 5.08 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(justify left)
+				)
+			)
+			(property "Value" "Crystal_GND24"
+				(at 3.175 3.175 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(justify left)
+				)
+			)
+			(property "Footprint" ""
+				(at 0 0 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(hide yes)
+				)
+			)
+			(property "Datasheet" "~"
+				(at 0 0 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(hide yes)
+				)
+			)
+			(property "Description" "Four pin crystal, GND on pins 2 and 4"
+				(at 0 0 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(hide yes)
+				)
+			)
+			(property private "KLC_S3.3" "The rectangle is not a symbol body but a graphical element"
+				(at 0 -12.7 0)
+				(show_name)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(hide yes)
+				)
+			)
+			(property private "KLC_S4.1" "Some pins are on 50mil grid to make the symbol small"
+				(at 0 -15.24 0)
+				(show_name)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(hide yes)
+				)
+			)
+			(property "ki_keywords" "quartz ceramic resonator oscillator"
+				(at 0 0 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(hide yes)
+				)
+			)
+			(property "ki_fp_filters" "Crystal*"
+				(at 0 0 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(hide yes)
+				)
+			)
+			(symbol "Crystal_GND24_0_1"
+				(polyline
+					(pts
+						(xy -2.54 2.286)
+						(xy -2.54 3.556)
+						(xy 2.54 3.556)
+						(xy 2.54 2.286)
+					)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy -2.54 0)
+						(xy -2.032 0)
+					)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy -2.54 -2.286)
+						(xy -2.54 -3.556)
+						(xy 2.54 -3.556)
+						(xy 2.54 -2.286)
+					)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy -2.032 -1.27)
+						(xy -2.032 1.27)
+					)
+					(stroke
+						(width 0.508)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(rectangle
+					(start -1.143 2.54)
+					(end 1.143 -2.54)
+					(stroke
+						(width 0.3048)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy 0 -3.81)
+						(xy 0 -3.556)
+					)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy 2.032 0)
+						(xy 2.54 0)
+					)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy 2.032 -1.27)
+						(xy 2.032 1.27)
+					)
+					(stroke
+						(width 0.508)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+			)
+			(symbol "Crystal_GND24_1_1"
+				(pin passive line
+					(at -3.81 0 0)
+					(length 1.27)
+					(name "1"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "1"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at 0 -5.08 90)
+					(length 1.27)
+					(name "G"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "2"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at 0 -5.08 90)
+					(length 1.27)
+					(hide yes)
+					(name "G"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "4"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at 3.81 0 180)
+					(length 1.27)
+					(name "3"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "3"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+			)
+			(embedded_fonts no)
+		)
+		(symbol "Switch:SW_Push"
+			(pin_numbers
+				(hide yes)
+			)
+			(pin_names
+				(offset 1.016)
+				(hide yes)
+			)
+			(exclude_from_sim no)
+			(in_bom yes)
+			(on_board yes)
+			(property "Reference" "SW"
+				(at 1.27 2.54 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(justify left)
+				)
+			)
+			(property "Value" "SW_Push"
+				(at 0 -1.524 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Footprint" ""
+				(at 0 5.08 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(hide yes)
+				)
+			)
+			(property "Datasheet" "~"
+				(at 0 5.08 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(hide yes)
+				)
+			)
+			(property "Description" "Push button switch, generic, two pins"
+				(at 0 0 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(hide yes)
+				)
+			)
+			(property "ki_keywords" "switch normally-open pushbutton push-button"
+				(at 0 0 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(hide yes)
+				)
+			)
+			(symbol "SW_Push_0_1"
+				(circle
+					(center -2.032 0)
+					(radius 0.508)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy 0 1.27)
+						(xy 0 3.048)
+					)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(circle
+					(center 2.032 0)
+					(radius 0.508)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy 2.54 1.27)
+						(xy -2.54 1.27)
+					)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(pin passive line
+					(at -5.08 0 0)
+					(length 2.54)
+					(name "1"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "1"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at 5.08 0 180)
+					(length 2.54)
+					(name "2"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "2"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+			)
+			(embedded_fonts no)
+		)
+		(symbol "power:GND"
+			(power)
+			(pin_numbers
+				(hide yes)
+			)
+			(pin_names
+				(offset 0)
+				(hide yes)
+			)
+			(exclude_from_sim no)
+			(in_bom yes)
+			(on_board yes)
+			(property "Reference" "#PWR"
+				(at 0 -6.35 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(hide yes)
+				)
+			)
+			(property "Value" "GND"
+				(at 0 -3.81 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Footprint" ""
+				(at 0 0 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(hide yes)
+				)
+			)
+			(property "Datasheet" ""
+				(at 0 0 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(hide yes)
+				)
+			)
+			(property "Description" "Power symbol creates a global label with name \"GND\" , ground"
+				(at 0 0 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(hide yes)
+				)
+			)
+			(property "ki_keywords" "global power"
+				(at 0 0 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(hide yes)
+				)
+			)
+			(symbol "GND_0_1"
+				(polyline
+					(pts
+						(xy 0 0)
+						(xy 0 -1.27)
+						(xy 1.27 -1.27)
+						(xy 0 -2.54)
+						(xy -1.27 -1.27)
+						(xy 0 -1.27)
+					)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+			)
+			(symbol "GND_1_1"
+				(pin power_in line
+					(at 0 0 270)
+					(length 0)
+					(name "~"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "1"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+			)
+			(embedded_fonts no)
+		)
+	)
+	(wire (pts (xy 72.39 50.8) (xy 69.85 50.8)) (stroke (width 0) (type default)) (uuid "be5af825-1ac8-5606-ba14-05cdc56221a9"))
+	(wire (pts (xy 80.01 50.8) (xy 82.55 50.8)) (stroke (width 0) (type default)) (uuid "23ab4332-09d1-582d-9723-a11c24fc817e"))
+	(wire (pts (xy 50.8 62.23) (xy 50.8 59.69)) (stroke (width 0) (type default)) (uuid "f5841033-71b7-5b88-a014-1c949cd98b22"))
+	(wire (pts (xy 101.6 62.23) (xy 101.6 59.69)) (stroke (width 0) (type default)) (uuid "11da0b22-7cca-52f8-a665-ef2874f4204f"))
+	(wire (pts (xy 207.01 50.8) (xy 204.47 50.8)) (stroke (width 0) (type default)) (uuid "d3ac052f-0de9-58db-96d0-8db8300e2931"))
+	(wire (pts (xy 214.63 50.8) (xy 217.17 50.8)) (stroke (width 0) (type default)) (uuid "b7dd8634-eb01-53c2-ae65-c0b7ea47b106"))
+	(wire (pts (xy 185.42 62.23) (xy 185.42 59.69)) (stroke (width 0) (type default)) (uuid "33fe5b3b-3caf-5b51-9f79-2b591f2b3b2a"))
+	(wire (pts (xy 236.22 62.23) (xy 236.22 59.69)) (stroke (width 0) (type default)) (uuid "e8bf5518-ea52-5f14-b745-95c7b4376d3e"))
+	(wire (pts (xy 76.2 127) (xy 76.2 124.46)) (stroke (width 0) (type default)) (uuid "d321ec8e-d325-51a0-9211-062182436f75"))
+	(wire (pts (xy 50.8 128.27) (xy 50.8 125.73)) (stroke (width 0) (type default)) (uuid "3ca49520-1909-5e5e-b9aa-074eed98f763"))
+	(wire (pts (xy 101.6 132.08) (xy 101.6 134.62)) (stroke (width 0) (type default)) (uuid "70b07840-7a6a-5f50-9f9c-fcae09f7d4c4"))
+	(rectangle (start 20.32 25.4) (end 149.86 101.6) (stroke (width 0.254) (type dash) (color 0 72 132 1)) (fill (type none)) (uuid "d378051f-bdce-5832-9ca3-1bda8d5e59d9"))
+	(rectangle (start 152.4 25.4) (end 284.48 101.6) (stroke (width 0.254) (type dash) (color 0 72 132 1)) (fill (type none)) (uuid "fc2b263e-60df-568b-9d7a-6ff7860291be"))
+	(rectangle (start 20.32 106.68) (end 149.86 177.8) (stroke (width 0.254) (type dash) (color 0 72 132 1)) (fill (type none)) (uuid "b218dd53-0a94-5df9-80fc-db8671fd52f7"))
+	(text "HSE 16 MHz CRYSTAL" (exclude_from_sim no) (at 21.59 26.67 0) (effects (font (size 1.5 1.5) (bold yes)) (justify left top)) (uuid "900bbeb1-f3ef-5019-aa04-aadf65f3874a"))
+	(text "CL = 10 pF: C = 2 x (CL - Cstray 2.5 pF) = 15 pF C0G.\ngm_crit = 0.48 mA/V < Gmcritmax 1.5 mA/V (DS10198 Table 57).\nReason to fit: CAN bit-timing accuracy and USB clock via PLLSAI1." (exclude_from_sim no) (at 22.86 81.28 0) (effects (font (size 1.27 1.27)) (justify left top)) (uuid "38fdc088-4639-50f7-97dd-0be5949f279b"))
+	(text "LSE 32.768 kHz CRYSTAL" (exclude_from_sim no) (at 153.67 26.67 0) (effects (font (size 1.5 1.5) (bold yes)) (justify left top)) (uuid "7da0a889-cb95-5f91-9e85-5261f3e71fa9"))
+	(text "CL = 7 pF: C = 2 x (7 - 2.5) = 9 pF -> 8.2 pF C0G.\ngm_crit = 0.80 uA/V -> use LSEDRV = medium-high (1.7 uA/V).\nFeeds the internal RTC and MSI PLL-mode trimming." (exclude_from_sim no) (at 154.94 81.28 0) (effects (font (size 1.27 1.27)) (justify left top)) (uuid "bb07e54d-35d8-5836-9710-445c7d995c77"))
+	(text "RESET" (exclude_from_sim no) (at 21.59 107.95 0) (effects (font (size 1.5 1.5) (bold yes)) (justify left top)) (uuid "9f078ac7-8cf1-5138-bbaa-af4d7721f0f3"))
+	(text "NRST has an internal ~40 k pull-up (DS10198 Table 75).\nC305 100 nF per AN4555. No external supervisor: the L476\nhas always-on POR/PDR and programmable BOR (BOR level 0-4)." (exclude_from_sim no) (at 22.86 152.4 0) (effects (font (size 1.27 1.27)) (justify left top)) (uuid "25e8a85d-d486-5481-b326-17567635c39b"))
+	(text "DESIGN NOTES - CLOCK_RESET\n1. HSE 16 MHz -> PLL -> 80 MHz SYSCLK; PLLSAI1 -> 48 MHz USB (the L476 has no HSI48).\n2. LSE 32.768 kHz for the internal RTC and MSI auto-trim.\n3. Keep both crystals and their capacitors next to pins 3-6, guard with GND, no tracks under them.\n4. Reset sources: SW301, SWD probe (J701 pin 10), internal POR/BOR/IWDG." (exclude_from_sim no) (at 152.4 106.68 0) (effects (font (size 1.27 1.27)) (justify left top)) (uuid "7410083d-e633-5ca3-9693-af3e11d4820e"))
+	(hierarchical_label "OSC_IN" (shape bidirectional) (at 69.85 50.8 180) (fields_autoplaced yes) (effects (font (size 1.27 1.27)) (justify right)) (uuid "8a59fb97-c0d5-5491-a289-0dfc16243957"))
+	(hierarchical_label "OSC_OUT" (shape bidirectional) (at 82.55 50.8 0) (fields_autoplaced yes) (effects (font (size 1.27 1.27)) (justify left)) (uuid "622d0acc-72ec-5460-8d44-d7dfb10bf5f5"))
+	(hierarchical_label "OSC_IN" (shape bidirectional) (at 50.8 59.69 90) (fields_autoplaced yes) (effects (font (size 1.27 1.27)) (justify left)) (uuid "173b2b84-aea4-570e-8b14-c528270d0d5c"))
+	(hierarchical_label "OSC_OUT" (shape bidirectional) (at 101.6 59.69 90) (fields_autoplaced yes) (effects (font (size 1.27 1.27)) (justify left)) (uuid "71799602-6001-5b68-857a-fbcd31c85306"))
+	(hierarchical_label "LSE_IN" (shape bidirectional) (at 204.47 50.8 180) (fields_autoplaced yes) (effects (font (size 1.27 1.27)) (justify right)) (uuid "ea20e5f1-7eb9-5376-a0f8-2bb588b7b3b5"))
+	(hierarchical_label "LSE_OUT" (shape bidirectional) (at 217.17 50.8 0) (fields_autoplaced yes) (effects (font (size 1.27 1.27)) (justify left)) (uuid "f06939cd-494b-564f-b71b-e34cbbe995d1"))
+	(hierarchical_label "LSE_IN" (shape bidirectional) (at 185.42 59.69 90) (fields_autoplaced yes) (effects (font (size 1.27 1.27)) (justify left)) (uuid "619c5237-09ab-5573-8c48-0a86d1ded983"))
+	(hierarchical_label "LSE_OUT" (shape bidirectional) (at 236.22 59.69 90) (fields_autoplaced yes) (effects (font (size 1.27 1.27)) (justify left)) (uuid "d8a2e6d1-301a-5abb-987c-d669e8ea02ba"))
+	(hierarchical_label "NRST" (shape bidirectional) (at 76.2 124.46 90) (fields_autoplaced yes) (effects (font (size 1.27 1.27)) (justify left)) (uuid "b087922c-b078-555e-a5b4-0bb5e178718c"))
+	(hierarchical_label "NRST" (shape bidirectional) (at 50.8 125.73 90) (fields_autoplaced yes) (effects (font (size 1.27 1.27)) (justify left)) (uuid "7d2584c6-9684-5cbe-9fa4-76809545ce29"))
+	(hierarchical_label "NRST" (shape bidirectional) (at 101.6 134.62 270) (fields_autoplaced yes) (effects (font (size 1.27 1.27)) (justify right)) (uuid "79c2b459-0236-5cec-a3e9-f1c05aff2d17"))
+	(symbol (lib_id "Device:Crystal_GND24") (at 76.2 50.8 0) (unit 1) (exclude_from_sim no) (in_bom yes) (on_board yes) (dnp no) (uuid "db24c072-8004-5d19-bd80-bb7ef44399b7")
+		(property "Reference" "Y301" (at 74.93 44.45 0) (effects (font (size 1.27 1.27)) (justify left)))
+		(property "Value" "16MHz" (at 74.93 46.99 0) (effects (font (size 1.27 1.27)) (justify left)))
+		(property "Footprint" "Crystal:Crystal_SMD_3225-4Pin_3.2x2.5mm" (at 74.93 49.53 0) (effects (font (size 1.27 1.27)) (justify left) (hide yes)))
+		(property "Datasheet" "https://abracon.com/Resonators/abm8.pdf" (at 74.93 49.53 0) (effects (font (size 1.27 1.27)) (justify left) (hide yes)))
+		(property "Description" "Four pin crystal, GND on pins 2 and 4" (at 74.93 49.53 0) (effects (font (size 1.27 1.27)) (justify left) (hide yes)))
+		(property "Manufacturer" "Abracon" (at 74.93 49.53 0) (effects (font (size 1.27 1.27)) (justify left) (hide yes)))
+		(property "MPN" "ABM8-16.000MHZ-10-D1X-T" (at 74.93 49.53 0) (effects (font (size 1.27 1.27)) (justify left) (hide yes)))
+		(property "Spec" "16 MHz fundamental, CL 10 pF, ESR 70 Ohm max, +/-10 ppm, -40..85 C, 3.2x2.5 mm" (at 74.93 49.53 0) (effects (font (size 1.27 1.27)) (justify left) (hide yes)))
+		(pin "1" (uuid "33cd9921-37e9-57dd-b691-bd8ae8188553"))
+		(pin "2" (uuid "e6070390-1ff6-5e21-99a4-84501e8cb710"))
+		(pin "4" (uuid "497c843c-7d3c-58a2-96fa-44805b8abfba"))
+		(pin "3" (uuid "a4b516c3-f763-5fbe-b677-41e5b82e98c0"))
+		(instances (project "CubeSat_OBC" (path "/9657e8c2-9ab1-5aff-80b0-148c1676970c/5ae6a14a-e943-55d6-a659-2c19cb6f7e73" (reference "Y301") (unit 1))))
+	)
+	(symbol (lib_id "power:GND") (at 76.2 55.88 0) (unit 1) (exclude_from_sim no) (in_bom no) (on_board no) (dnp no) (uuid "0b18197a-cc28-5274-9b0d-5ae19604c96f")
+		(property "Reference" "#PWR401" (at 76.2 55.88 0) (effects (font (size 1.27 1.27)) (hide yes)))
+		(property "Value" "GND" (at 76.2 60.28 0) (effects (font (size 1.27 1.27))))
+		(property "Footprint" "" (at 76.2 62.82 0) (effects (font (size 1.27 1.27)) (hide yes)))
+		(property "Datasheet" "" (at 76.2 62.82 0) (effects (font (size 1.27 1.27)) (hide yes)))
+		(property "Description" "Power symbol creates a global label with name \\\"GND\\\" , ground" (at 76.2 62.82 0) (effects (font (size 1.27 1.27)) (hide yes)))
+		(pin "1" (uuid "66a83375-cb0c-57f0-9b31-cea3255471da"))
+		(instances (project "CubeSat_OBC" (path "/9657e8c2-9ab1-5aff-80b0-148c1676970c/5ae6a14a-e943-55d6-a659-2c19cb6f7e73" (reference "#PWR401") (unit 1))))
+	)
+	(symbol (lib_id "Device:C") (at 50.8 66.04 0) (unit 1) (exclude_from_sim no) (in_bom yes) (on_board yes) (dnp no) (uuid "264f77e3-e9d1-5237-a07e-4ff041aeaca9")
+		(property "Reference" "C301" (at 53.34 64.77 0) (effects (font (size 1.27 1.27)) (justify left)))
+		(property "Value" "15pF" (at 53.34 67.31 0) (effects (font (size 1.27 1.27)) (justify left)))
+		(property "Footprint" "Capacitor_SMD:C_0603_1608Metric" (at 53.34 69.85 0) (effects (font (size 1.27 1.27)) (justify left) (hide yes)))
+		(property "Datasheet" "" (at 53.34 69.85 0) (effects (font (size 1.27 1.27)) (justify left) (hide yes)))
+		(property "Description" "Ceramic capacitor" (at 53.34 69.85 0) (effects (font (size 1.27 1.27)) (justify left) (hide yes)))
+		(property "Spec" "15pF 50V C0G/NP0 5% 0603" (at 53.34 69.85 0) (effects (font (size 1.27 1.27)) (justify left) (hide yes)))
+		(property "Manufacturer" "Generic (Murata GRM / Samsung CL / Yageo CC series)" (at 53.34 69.85 0) (effects (font (size 1.27 1.27)) (justify left) (hide yes)))
+		(property "MPN" "-" (at 53.34 69.85 0) (effects (font (size 1.27 1.27)) (justify left) (hide yes)))
+		(pin "1" (uuid "09d33f7a-afc6-5c6a-ab69-f8956eb9d245"))
+		(pin "2" (uuid "1abf0f1e-13a6-55d8-8a14-45139bbd9335"))
+		(instances (project "CubeSat_OBC" (path "/9657e8c2-9ab1-5aff-80b0-148c1676970c/5ae6a14a-e943-55d6-a659-2c19cb6f7e73" (reference "C301") (unit 1))))
+	)
+	(symbol (lib_id "power:GND") (at 50.8 69.85 0) (unit 1) (exclude_from_sim no) (in_bom no) (on_board no) (dnp no) (uuid "7c88d10a-52ec-5809-a803-f4479c90f520")
+		(property "Reference" "#PWR402" (at 50.8 69.85 0) (effects (font (size 1.27 1.27)) (hide yes)))
+		(property "Value" "GND" (at 50.8 74.25 0) (effects (font (size 1.27 1.27))))
+		(property "Footprint" "" (at 50.8 76.79 0) (effects (font (size 1.27 1.27)) (hide yes)))
+		(property "Datasheet" "" (at 50.8 76.79 0) (effects (font (size 1.27 1.27)) (hide yes)))
+		(property "Description" "Power symbol creates a global label with name \\\"GND\\\" , ground" (at 50.8 76.79 0) (effects (font (size 1.27 1.27)) (hide yes)))
+		(pin "1" (uuid "7ec05b71-849f-57ac-a2f3-f826c3aec408"))
+		(instances (project "CubeSat_OBC" (path "/9657e8c2-9ab1-5aff-80b0-148c1676970c/5ae6a14a-e943-55d6-a659-2c19cb6f7e73" (reference "#PWR402") (unit 1))))
+	)
+	(symbol (lib_id "Device:C") (at 101.6 66.04 0) (unit 1) (exclude_from_sim no) (in_bom yes) (on_board yes) (dnp no) (uuid "99307650-1774-5be1-9a85-b1565f175673")
+		(property "Reference" "C302" (at 104.14 64.77 0) (effects (font (size 1.27 1.27)) (justify left)))
+		(property "Value" "15pF" (at 104.14 67.31 0) (effects (font (size 1.27 1.27)) (justify left)))
+		(property "Footprint" "Capacitor_SMD:C_0603_1608Metric" (at 104.14 69.85 0) (effects (font (size 1.27 1.27)) (justify left) (hide yes)))
+		(property "Datasheet" "" (at 104.14 69.85 0) (effects (font (size 1.27 1.27)) (justify left) (hide yes)))
+		(property "Description" "Ceramic capacitor" (at 104.14 69.85 0) (effects (font (size 1.27 1.27)) (justify left) (hide yes)))
+		(property "Spec" "15pF 50V C0G/NP0 5% 0603" (at 104.14 69.85 0) (effects (font (size 1.27 1.27)) (justify left) (hide yes)))
+		(property "Manufacturer" "Generic (Murata GRM / Samsung CL / Yageo CC series)" (at 104.14 69.85 0) (effects (font (size 1.27 1.27)) (justify left) (hide yes)))
+		(property "MPN" "-" (at 104.14 69.85 0) (effects (font (size 1.27 1.27)) (justify left) (hide yes)))
+		(pin "1" (uuid "9c9ff7e9-30b6-5f7a-be34-d912584fe99c"))
+		(pin "2" (uuid "ee9d6bde-b31b-5fee-afaa-17c115cb2b18"))
+		(instances (project "CubeSat_OBC" (path "/9657e8c2-9ab1-5aff-80b0-148c1676970c/5ae6a14a-e943-55d6-a659-2c19cb6f7e73" (reference "C302") (unit 1))))
+	)
+	(symbol (lib_id "power:GND") (at 101.6 69.85 0) (unit 1) (exclude_from_sim no) (in_bom no) (on_board no) (dnp no) (uuid "1034a630-3846-5dee-917a-d2a5c5102daa")
+		(property "Reference" "#PWR403" (at 101.6 69.85 0) (effects (font (size 1.27 1.27)) (hide yes)))
+		(property "Value" "GND" (at 101.6 74.25 0) (effects (font (size 1.27 1.27))))
+		(property "Footprint" "" (at 101.6 76.79 0) (effects (font (size 1.27 1.27)) (hide yes)))
+		(property "Datasheet" "" (at 101.6 76.79 0) (effects (font (size 1.27 1.27)) (hide yes)))
+		(property "Description" "Power symbol creates a global label with name \\\"GND\\\" , ground" (at 101.6 76.79 0) (effects (font (size 1.27 1.27)) (hide yes)))
+		(pin "1" (uuid "040f5b92-6c93-5575-ad5b-f56eecb4353e"))
+		(instances (project "CubeSat_OBC" (path "/9657e8c2-9ab1-5aff-80b0-148c1676970c/5ae6a14a-e943-55d6-a659-2c19cb6f7e73" (reference "#PWR403") (unit 1))))
+	)
+	(symbol (lib_id "Device:Crystal") (at 210.82 50.8 0) (unit 1) (exclude_from_sim no) (in_bom yes) (on_board yes) (dnp no) (uuid "7c8398ca-48c2-56c0-9dc8-8644f8b23827")
+		(property "Reference" "Y302" (at 210.82 46.99 0) (effects (font (size 1.27 1.27))))
+		(property "Value" "32.768kHz" (at 210.82 54.61 0) (effects (font (size 1.27 1.27))))
+		(property "Footprint" "Crystal:Crystal_SMD_3215-2Pin_3.2x1.5mm" (at 210.82 57.15 0) (effects (font (size 1.27 1.27)) (hide yes)))
+		(property "Datasheet" "https://abracon.com/Resonators/ABS07.pdf" (at 210.82 57.15 0) (effects (font (size 1.27 1.27)) (hide yes)))
+		(property "Description" "Two pin crystal" (at 210.82 57.15 0) (effects (font (size 1.27 1.27)) (hide yes)))
+		(property "Manufacturer" "Abracon" (at 210.82 57.15 0) (effects (font (size 1.27 1.27)) (hide yes)))
+		(property "MPN" "ABS07-32.768KHZ-7-T" (at 210.82 57.15 0) (effects (font (size 1.27 1.27)) (hide yes)))
+		(property "Spec" "32.768 kHz, CL 7 pF, ESR 70 kOhm max, +/-20 ppm, 3.2x1.5 mm" (at 210.82 57.15 0) (effects (font (size 1.27 1.27)) (hide yes)))
+		(pin "1" (uuid "2b099db6-b194-5d73-a2c8-1148d22b9756"))
+		(pin "2" (uuid "97a64602-308f-5146-9985-5040d3dcfbf2"))
+		(instances (project "CubeSat_OBC" (path "/9657e8c2-9ab1-5aff-80b0-148c1676970c/5ae6a14a-e943-55d6-a659-2c19cb6f7e73" (reference "Y302") (unit 1))))
+	)
+	(symbol (lib_id "Device:C") (at 185.42 66.04 0) (unit 1) (exclude_from_sim no) (in_bom yes) (on_board yes) (dnp no) (uuid "246e9089-71d1-5767-bce9-50820355f2d2")
+		(property "Reference" "C303" (at 187.96 64.77 0) (effects (font (size 1.27 1.27)) (justify left)))
+		(property "Value" "8.2pF" (at 187.96 67.31 0) (effects (font (size 1.27 1.27)) (justify left)))
+		(property "Footprint" "Capacitor_SMD:C_0603_1608Metric" (at 187.96 69.85 0) (effects (font (size 1.27 1.27)) (justify left) (hide yes)))
+		(property "Datasheet" "" (at 187.96 69.85 0) (effects (font (size 1.27 1.27)) (justify left) (hide yes)))
+		(property "Description" "Ceramic capacitor" (at 187.96 69.85 0) (effects (font (size 1.27 1.27)) (justify left) (hide yes)))
+		(property "Spec" "8.2pF 50V C0G/NP0 +/-0.25pF 0603" (at 187.96 69.85 0) (effects (font (size 1.27 1.27)) (justify left) (hide yes)))
+		(property "Manufacturer" "Generic (Murata GRM / Samsung CL / Yageo CC series)" (at 187.96 69.85 0) (effects (font (size 1.27 1.27)) (justify left) (hide yes)))
+		(property "MPN" "-" (at 187.96 69.85 0) (effects (font (size 1.27 1.27)) (justify left) (hide yes)))
+		(pin "1" (uuid "3cce09d0-8293-5110-b52f-4fea29fd041b"))
+		(pin "2" (uuid "c65c4b0f-7e59-510a-ab00-edee38200d11"))
+		(instances (project "CubeSat_OBC" (path "/9657e8c2-9ab1-5aff-80b0-148c1676970c/5ae6a14a-e943-55d6-a659-2c19cb6f7e73" (reference "C303") (unit 1))))
+	)
+	(symbol (lib_id "power:GND") (at 185.42 69.85 0) (unit 1) (exclude_from_sim no) (in_bom no) (on_board no) (dnp no) (uuid "dfbf03a7-76ad-55ca-afb5-c1a136152ff4")
+		(property "Reference" "#PWR404" (at 185.42 69.85 0) (effects (font (size 1.27 1.27)) (hide yes)))
+		(property "Value" "GND" (at 185.42 74.25 0) (effects (font (size 1.27 1.27))))
+		(property "Footprint" "" (at 185.42 76.79 0) (effects (font (size 1.27 1.27)) (hide yes)))
+		(property "Datasheet" "" (at 185.42 76.79 0) (effects (font (size 1.27 1.27)) (hide yes)))
+		(property "Description" "Power symbol creates a global label with name \\\"GND\\\" , ground" (at 185.42 76.79 0) (effects (font (size 1.27 1.27)) (hide yes)))
+		(pin "1" (uuid "b21bc8ec-c76b-57e4-b91f-018c8daca666"))
+		(instances (project "CubeSat_OBC" (path "/9657e8c2-9ab1-5aff-80b0-148c1676970c/5ae6a14a-e943-55d6-a659-2c19cb6f7e73" (reference "#PWR404") (unit 1))))
+	)
+	(symbol (lib_id "Device:C") (at 236.22 66.04 0) (unit 1) (exclude_from_sim no) (in_bom yes) (on_board yes) (dnp no) (uuid "ee9ae1db-b666-56bb-8d20-0c94d26fa0e1")
+		(property "Reference" "C304" (at 238.76 64.77 0) (effects (font (size 1.27 1.27)) (justify left)))
+		(property "Value" "8.2pF" (at 238.76 67.31 0) (effects (font (size 1.27 1.27)) (justify left)))
+		(property "Footprint" "Capacitor_SMD:C_0603_1608Metric" (at 238.76 69.85 0) (effects (font (size 1.27 1.27)) (justify left) (hide yes)))
+		(property "Datasheet" "" (at 238.76 69.85 0) (effects (font (size 1.27 1.27)) (justify left) (hide yes)))
+		(property "Description" "Ceramic capacitor" (at 238.76 69.85 0) (effects (font (size 1.27 1.27)) (justify left) (hide yes)))
+		(property "Spec" "8.2pF 50V C0G/NP0 +/-0.25pF 0603" (at 238.76 69.85 0) (effects (font (size 1.27 1.27)) (justify left) (hide yes)))
+		(property "Manufacturer" "Generic (Murata GRM / Samsung CL / Yageo CC series)" (at 238.76 69.85 0) (effects (font (size 1.27 1.27)) (justify left) (hide yes)))
+		(property "MPN" "-" (at 238.76 69.85 0) (effects (font (size 1.27 1.27)) (justify left) (hide yes)))
+		(pin "1" (uuid "e43bb13c-f33b-5d00-ae3d-ab66cecf78bf"))
+		(pin "2" (uuid "db51509d-c49c-5024-a0af-db7e661af529"))
+		(instances (project "CubeSat_OBC" (path "/9657e8c2-9ab1-5aff-80b0-148c1676970c/5ae6a14a-e943-55d6-a659-2c19cb6f7e73" (reference "C304") (unit 1))))
+	)
+	(symbol (lib_id "power:GND") (at 236.22 69.85 0) (unit 1) (exclude_from_sim no) (in_bom no) (on_board no) (dnp no) (uuid "43e6b2b4-6d29-5ac5-bc7c-605f9063f870")
+		(property "Reference" "#PWR405" (at 236.22 69.85 0) (effects (font (size 1.27 1.27)) (hide yes)))
+		(property "Value" "GND" (at 236.22 74.25 0) (effects (font (size 1.27 1.27))))
+		(property "Footprint" "" (at 236.22 76.79 0) (effects (font (size 1.27 1.27)) (hide yes)))
+		(property "Datasheet" "" (at 236.22 76.79 0) (effects (font (size 1.27 1.27)) (hide yes)))
+		(property "Description" "Power symbol creates a global label with name \\\"GND\\\" , ground" (at 236.22 76.79 0) (effects (font (size 1.27 1.27)) (hide yes)))
+		(pin "1" (uuid "43fb8e13-8564-55c5-8126-b1da22b2b741"))
+		(instances (project "CubeSat_OBC" (path "/9657e8c2-9ab1-5aff-80b0-148c1676970c/5ae6a14a-e943-55d6-a659-2c19cb6f7e73" (reference "#PWR405") (unit 1))))
+	)
+	(symbol (lib_id "Switch:SW_Push") (at 76.2 132.08 270) (unit 1) (exclude_from_sim no) (in_bom yes) (on_board yes) (dnp no) (uuid "fbb0a735-884b-5ce0-a08b-f6f29b895405")
+		(property "Reference" "SW301" (at 78.74 130.81 270) (effects (font (size 1.27 1.27)) (justify right)))
+		(property "Value" "RESET" (at 78.74 133.35 270) (effects (font (size 1.27 1.27)) (justify right)))
+		(property "Footprint" "Button_Switch_SMD:SW_SPST_PTS810" (at 78.74 135.89 270) (effects (font (size 1.27 1.27)) (justify right) (hide yes)))
+		(property "Datasheet" "https://www.ckswitches.com/media/1476/pts810.pdf" (at 78.74 135.89 270) (effects (font (size 1.27 1.27)) (justify right) (hide yes)))
+		(property "Description" "Push button switch, generic, two pins" (at 78.74 135.89 270) (effects (font (size 1.27 1.27)) (justify right) (hide yes)))
+		(property "Manufacturer" "C&K" (at 78.74 135.89 270) (effects (font (size 1.27 1.27)) (justify right) (hide yes)))
+		(property "MPN" "PTS810 SJM 250 SMTR LFS" (at 78.74 135.89 270) (effects (font (size 1.27 1.27)) (justify right) (hide yes)))
+		(property "Spec" "SPST-NO tactile, 4.2x3.2 mm, 50 mA 16 V" (at 78.74 135.89 270) (effects (font (size 1.27 1.27)) (justify right) (hide yes)))
+		(pin "1" (uuid "06ab5ba3-dda3-5806-bfcd-d43b45a3f350"))
+		(pin "2" (uuid "cec0f8c0-1b16-51a0-bafb-4c7d759ce952"))
+		(instances (project "CubeSat_OBC" (path "/9657e8c2-9ab1-5aff-80b0-148c1676970c/5ae6a14a-e943-55d6-a659-2c19cb6f7e73" (reference "SW301") (unit 1))))
+	)
+	(symbol (lib_id "power:GND") (at 76.2 137.16 0) (unit 1) (exclude_from_sim no) (in_bom no) (on_board no) (dnp no) (uuid "f710486b-e1c0-5d72-b4d2-2ae3648a2c0a")
+		(property "Reference" "#PWR406" (at 76.2 137.16 0) (effects (font (size 1.27 1.27)) (hide yes)))
+		(property "Value" "GND" (at 76.2 141.56 0) (effects (font (size 1.27 1.27))))
+		(property "Footprint" "" (at 76.2 144.1 0) (effects (font (size 1.27 1.27)) (hide yes)))
+		(property "Datasheet" "" (at 76.2 144.1 0) (effects (font (size 1.27 1.27)) (hide yes)))
+		(property "Description" "Power symbol creates a global label with name \\\"GND\\\" , ground" (at 76.2 144.1 0) (effects (font (size 1.27 1.27)) (hide yes)))
+		(pin "1" (uuid "540a3fa9-6c99-5467-a583-81c75cef3857"))
+		(instances (project "CubeSat_OBC" (path "/9657e8c2-9ab1-5aff-80b0-148c1676970c/5ae6a14a-e943-55d6-a659-2c19cb6f7e73" (reference "#PWR406") (unit 1))))
+	)
+	(symbol (lib_id "Device:C") (at 50.8 132.08 0) (unit 1) (exclude_from_sim no) (in_bom yes) (on_board yes) (dnp no) (uuid "e66683ab-d853-5d0c-8857-112a72d51556")
+		(property "Reference" "C305" (at 53.34 130.81 0) (effects (font (size 1.27 1.27)) (justify left)))
+		(property "Value" "100nF" (at 53.34 133.35 0) (effects (font (size 1.27 1.27)) (justify left)))
+		(property "Footprint" "Capacitor_SMD:C_0603_1608Metric" (at 53.34 135.89 0) (effects (font (size 1.27 1.27)) (justify left) (hide yes)))
+		(property "Datasheet" "" (at 53.34 135.89 0) (effects (font (size 1.27 1.27)) (justify left) (hide yes)))
+		(property "Description" "Ceramic capacitor" (at 53.34 135.89 0) (effects (font (size 1.27 1.27)) (justify left) (hide yes)))
+		(property "Spec" "100nF 16V X7R 10% 0603" (at 53.34 135.89 0) (effects (font (size 1.27 1.27)) (justify left) (hide yes)))
+		(property "Manufacturer" "Generic (Murata GRM / Samsung CL / Yageo CC series)" (at 53.34 135.89 0) (effects (font (size 1.27 1.27)) (justify left) (hide yes)))
+		(property "MPN" "-" (at 53.34 135.89 0) (effects (font (size 1.27 1.27)) (justify left) (hide yes)))
+		(pin "1" (uuid "e53165b0-349f-546e-b1f2-5bd64ea1806e"))
+		(pin "2" (uuid "f6518b9d-b038-596a-9930-e31602147a5b"))
+		(instances (project "CubeSat_OBC" (path "/9657e8c2-9ab1-5aff-80b0-148c1676970c/5ae6a14a-e943-55d6-a659-2c19cb6f7e73" (reference "C305") (unit 1))))
+	)
+	(symbol (lib_id "power:GND") (at 50.8 135.89 0) (unit 1) (exclude_from_sim no) (in_bom no) (on_board no) (dnp no) (uuid "c106e5f7-6664-5098-ad74-b61c4cf99265")
+		(property "Reference" "#PWR407" (at 50.8 135.89 0) (effects (font (size 1.27 1.27)) (hide yes)))
+		(property "Value" "GND" (at 50.8 140.29 0) (effects (font (size 1.27 1.27))))
+		(property "Footprint" "" (at 50.8 142.83 0) (effects (font (size 1.27 1.27)) (hide yes)))
+		(property "Datasheet" "" (at 50.8 142.83 0) (effects (font (size 1.27 1.27)) (hide yes)))
+		(property "Description" "Power symbol creates a global label with name \\\"GND\\\" , ground" (at 50.8 142.83 0) (effects (font (size 1.27 1.27)) (hide yes)))
+		(pin "1" (uuid "abba786b-6a0a-58e2-89c4-091de7609e38"))
+		(instances (project "CubeSat_OBC" (path "/9657e8c2-9ab1-5aff-80b0-148c1676970c/5ae6a14a-e943-55d6-a659-2c19cb6f7e73" (reference "#PWR407") (unit 1))))
+	)
+	(symbol (lib_id "Connector:TestPoint") (at 101.6 132.08 0) (unit 1) (exclude_from_sim no) (in_bom no) (on_board yes) (dnp no) (uuid "68d3bdd6-50dc-5227-9d88-bacb9856d9ca")
+		(property "Reference" "TP301" (at 103.505 129.54 0) (effects (font (size 1.27 1.27)) (justify left)))
+		(property "Value" "NRST" (at 103.505 130.81 0) (effects (font (size 1.27 1.27)) (justify left) (hide yes)))
+		(property "Footprint" "TestPoint:TestPoint_Pad_D1.5mm" (at 103.505 133.35 0) (effects (font (size 1.27 1.27)) (justify left) (hide yes)))
+		(property "Datasheet" "" (at 103.505 133.35 0) (effects (font (size 1.27 1.27)) (justify left) (hide yes)))
+		(property "Description" "test point" (at 103.505 133.35 0) (effects (font (size 1.27 1.27)) (justify left) (hide yes)))
+		(property "Spec" "1.5 mm round SMD test pad (no part to buy)" (at 103.505 133.35 0) (effects (font (size 1.27 1.27)) (justify left) (hide yes)))
+		(property "Manufacturer" "-" (at 103.505 133.35 0) (effects (font (size 1.27 1.27)) (justify left) (hide yes)))
+		(property "MPN" "-" (at 103.505 133.35 0) (effects (font (size 1.27 1.27)) (justify left) (hide yes)))
+		(pin "1" (uuid "31d188b2-9205-54d2-b388-c2eb3961bf20"))
+		(instances (project "CubeSat_OBC" (path "/9657e8c2-9ab1-5aff-80b0-148c1676970c/5ae6a14a-e943-55d6-a659-2c19cb6f7e73" (reference "TP301") (unit 1))))
+	)
+	(embedded_fonts no)
+)

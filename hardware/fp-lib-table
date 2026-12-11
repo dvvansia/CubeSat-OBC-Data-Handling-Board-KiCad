@@ -1,0 +1,4 @@
+(fp_lib_table
+	(version 7)
+	(lib (name "CubeSat_OBC")(type "KiCad")(uri "${KIPRJMOD}/Libraries/Footprints/CubeSat_OBC.pretty")(options "")(descr "Project footprints: Infineon TDFN-8 5x6, KEMET FT supercap"))
+)

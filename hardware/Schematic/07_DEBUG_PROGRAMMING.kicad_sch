@@ -1,0 +1,1181 @@
+(kicad_sch
+	(version 20250114)
+	(generator "eeschema")
+	(generator_version "9.0")
+	(uuid "7d5f2ceb-dc51-5690-87b4-4ebe96a0304d")
+	(paper "A3")
+	(title_block
+		(title "OBC - 07 DEBUG_PROGRAMMING")
+		(date "2026-12-11")
+		(rev "1.0")
+		(company "Educational design - NOT flight qualified")
+		(comment 1 "Sheet 07 DEBUG_PROGRAMMING")
+		(comment 2 "Parent: ROOT (CubeSat_OBC.kicad_sch)")
+	)
+	(lib_symbols
+		(symbol "Connector:Conn_ARM_JTAG_SWD_10"
+			(pin_names
+				(offset 1.016)
+			)
+			(exclude_from_sim no)
+			(in_bom yes)
+			(on_board yes)
+			(property "Reference" "J"
+				(at -2.54 16.51 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(justify right)
+				)
+			)
+			(property "Value" "Conn_ARM_JTAG_SWD_10"
+				(at -2.54 13.97 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(justify right bottom)
+				)
+			)
+			(property "Footprint" ""
+				(at 0 0 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(hide yes)
+				)
+			)
+			(property "Datasheet" "http://infocenter.arm.com/help/topic/com.arm.doc.ddi0314h/DDI0314H_coresight_components_trm.pdf"
+				(at -8.89 -31.75 90)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(hide yes)
+				)
+			)
+			(property "Description" "Cortex Debug Connector, standard ARM Cortex-M SWD and JTAG interface"
+				(at 0 0 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(hide yes)
+				)
+			)
+			(property "ki_keywords" "Cortex Debug Connector ARM SWD JTAG"
+				(at 0 0 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(hide yes)
+				)
+			)
+			(property "ki_fp_filters" "PinHeader?2x05?P1.27mm*"
+				(at 0 0 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(hide yes)
+				)
+			)
+			(symbol "Conn_ARM_JTAG_SWD_10_0_1"
+				(rectangle
+					(start -10.16 12.7)
+					(end 10.16 -12.7)
+					(stroke
+						(width 0.254)
+						(type default)
+					)
+					(fill
+						(type background)
+					)
+				)
+				(rectangle
+					(start -2.794 -12.7)
+					(end -2.286 -11.684)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(rectangle
+					(start -0.254 12.7)
+					(end 0.254 11.684)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(rectangle
+					(start -0.254 -12.7)
+					(end 0.254 -11.684)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(rectangle
+					(start 9.144 2.286)
+					(end 10.16 2.794)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(rectangle
+					(start 10.16 7.874)
+					(end 9.144 7.366)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(rectangle
+					(start 10.16 -0.254)
+					(end 9.144 0.254)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(rectangle
+					(start 10.16 -2.794)
+					(end 9.144 -2.286)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+			)
+			(symbol "Conn_ARM_JTAG_SWD_10_1_1"
+				(rectangle
+					(start 9.144 -5.334)
+					(end 10.16 -4.826)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(pin no_connect line
+					(at -10.16 0 0)
+					(length 2.54)
+					(hide yes)
+					(name "KEY"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "7"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at -2.54 -15.24 90)
+					(length 2.54)
+					(name "GNDDetect"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "9"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin power_in line
+					(at 0 15.24 270)
+					(length 2.54)
+					(name "VTref"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "1"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin power_in line
+					(at 0 -15.24 90)
+					(length 2.54)
+					(name "GND"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "3"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at 0 -15.24 90)
+					(length 2.54)
+					(hide yes)
+					(name "GND"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "5"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin open_collector line
+					(at 12.7 7.62 180)
+					(length 2.54)
+					(name "~{RESET}"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "10"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin output line
+					(at 12.7 2.54 180)
+					(length 2.54)
+					(name "SWCLK/TCK"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "4"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin bidirectional line
+					(at 12.7 0 180)
+					(length 2.54)
+					(name "SWDIO/TMS"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "2"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin input line
+					(at 12.7 -2.54 180)
+					(length 2.54)
+					(name "SWO/TDO"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "6"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin output line
+					(at 12.7 -5.08 180)
+					(length 2.54)
+					(name "NC/TDI"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "8"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+			)
+			(embedded_fonts no)
+		)
+		(symbol "Connector:TestPoint"
+			(pin_numbers
+				(hide yes)
+			)
+			(pin_names
+				(offset 0.762)
+				(hide yes)
+			)
+			(exclude_from_sim no)
+			(in_bom yes)
+			(on_board yes)
+			(property "Reference" "TP"
+				(at 0 6.858 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Value" "TestPoint"
+				(at 0 5.08 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Footprint" ""
+				(at 5.08 0 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(hide yes)
+				)
+			)
+			(property "Datasheet" "~"
+				(at 5.08 0 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(hide yes)
+				)
+			)
+			(property "Description" "test point"
+				(at 0 0 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(hide yes)
+				)
+			)
+			(property "ki_keywords" "test point tp"
+				(at 0 0 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(hide yes)
+				)
+			)
+			(property "ki_fp_filters" "Pin* Test*"
+				(at 0 0 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(hide yes)
+				)
+			)
+			(symbol "TestPoint_0_1"
+				(circle
+					(center 0 3.302)
+					(radius 0.762)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+			)
+			(symbol "TestPoint_1_1"
+				(pin passive line
+					(at 0 0 90)
+					(length 2.54)
+					(name "1"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "1"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+			)
+			(embedded_fonts no)
+		)
+		(symbol "Connector_Generic:Conn_01x02"
+			(pin_names
+				(offset 1.016)
+				(hide yes)
+			)
+			(exclude_from_sim no)
+			(in_bom yes)
+			(on_board yes)
+			(property "Reference" "J"
+				(at 0 2.54 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Value" "Conn_01x02"
+				(at 0 -5.08 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Footprint" ""
+				(at 0 0 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(hide yes)
+				)
+			)
+			(property "Datasheet" "~"
+				(at 0 0 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(hide yes)
+				)
+			)
+			(property "Description" "Generic connector, single row, 01x02, script generated (kicad-library-utils/schlib/autogen/connector/)"
+				(at 0 0 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(hide yes)
+				)
+			)
+			(property "ki_keywords" "connector"
+				(at 0 0 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(hide yes)
+				)
+			)
+			(property "ki_fp_filters" "Connector*:*_1x??_*"
+				(at 0 0 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(hide yes)
+				)
+			)
+			(symbol "Conn_01x02_1_1"
+				(rectangle
+					(start -1.27 1.27)
+					(end 1.27 -3.81)
+					(stroke
+						(width 0.254)
+						(type default)
+					)
+					(fill
+						(type background)
+					)
+				)
+				(rectangle
+					(start -1.27 0.127)
+					(end 0 -0.127)
+					(stroke
+						(width 0.1524)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(rectangle
+					(start -1.27 -2.413)
+					(end 0 -2.667)
+					(stroke
+						(width 0.1524)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(pin passive line
+					(at -5.08 0 0)
+					(length 3.81)
+					(name "Pin_1"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "1"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at -5.08 -2.54 0)
+					(length 3.81)
+					(name "Pin_2"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "2"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+			)
+			(embedded_fonts no)
+		)
+		(symbol "Connector_Generic:Conn_01x03"
+			(pin_names
+				(offset 1.016)
+				(hide yes)
+			)
+			(exclude_from_sim no)
+			(in_bom yes)
+			(on_board yes)
+			(property "Reference" "J"
+				(at 0 5.08 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Value" "Conn_01x03"
+				(at 0 -5.08 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Footprint" ""
+				(at 0 0 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(hide yes)
+				)
+			)
+			(property "Datasheet" "~"
+				(at 0 0 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(hide yes)
+				)
+			)
+			(property "Description" "Generic connector, single row, 01x03, script generated (kicad-library-utils/schlib/autogen/connector/)"
+				(at 0 0 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(hide yes)
+				)
+			)
+			(property "ki_keywords" "connector"
+				(at 0 0 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(hide yes)
+				)
+			)
+			(property "ki_fp_filters" "Connector*:*_1x??_*"
+				(at 0 0 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(hide yes)
+				)
+			)
+			(symbol "Conn_01x03_1_1"
+				(rectangle
+					(start -1.27 3.81)
+					(end 1.27 -3.81)
+					(stroke
+						(width 0.254)
+						(type default)
+					)
+					(fill
+						(type background)
+					)
+				)
+				(rectangle
+					(start -1.27 2.667)
+					(end 0 2.413)
+					(stroke
+						(width 0.1524)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(rectangle
+					(start -1.27 0.127)
+					(end 0 -0.127)
+					(stroke
+						(width 0.1524)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(rectangle
+					(start -1.27 -2.413)
+					(end 0 -2.667)
+					(stroke
+						(width 0.1524)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(pin passive line
+					(at -5.08 2.54 0)
+					(length 3.81)
+					(name "Pin_1"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "1"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at -5.08 0 0)
+					(length 3.81)
+					(name "Pin_2"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "2"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at -5.08 -2.54 0)
+					(length 3.81)
+					(name "Pin_3"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "3"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+			)
+			(embedded_fonts no)
+		)
+		(symbol "power:+3V3"
+			(power)
+			(pin_numbers
+				(hide yes)
+			)
+			(pin_names
+				(offset 0)
+				(hide yes)
+			)
+			(exclude_from_sim no)
+			(in_bom yes)
+			(on_board yes)
+			(property "Reference" "#PWR"
+				(at 0 -3.81 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(hide yes)
+				)
+			)
+			(property "Value" "+3V3"
+				(at 0 3.556 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Footprint" ""
+				(at 0 0 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(hide yes)
+				)
+			)
+			(property "Datasheet" ""
+				(at 0 0 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(hide yes)
+				)
+			)
+			(property "Description" "Power symbol creates a global label with name \"+3V3\""
+				(at 0 0 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(hide yes)
+				)
+			)
+			(property "ki_keywords" "global power"
+				(at 0 0 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(hide yes)
+				)
+			)
+			(symbol "+3V3_0_1"
+				(polyline
+					(pts
+						(xy -0.762 1.27)
+						(xy 0 2.54)
+					)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy 0 2.54)
+						(xy 0.762 1.27)
+					)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy 0 0)
+						(xy 0 2.54)
+					)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+			)
+			(symbol "+3V3_1_1"
+				(pin power_in line
+					(at 0 0 90)
+					(length 0)
+					(name "~"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "1"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+			)
+			(embedded_fonts no)
+		)
+		(symbol "power:GND"
+			(power)
+			(pin_numbers
+				(hide yes)
+			)
+			(pin_names
+				(offset 0)
+				(hide yes)
+			)
+			(exclude_from_sim no)
+			(in_bom yes)
+			(on_board yes)
+			(property "Reference" "#PWR"
+				(at 0 -6.35 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(hide yes)
+				)
+			)
+			(property "Value" "GND"
+				(at 0 -3.81 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Footprint" ""
+				(at 0 0 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(hide yes)
+				)
+			)
+			(property "Datasheet" ""
+				(at 0 0 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(hide yes)
+				)
+			)
+			(property "Description" "Power symbol creates a global label with name \"GND\" , ground"
+				(at 0 0 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(hide yes)
+				)
+			)
+			(property "ki_keywords" "global power"
+				(at 0 0 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(hide yes)
+				)
+			)
+			(symbol "GND_0_1"
+				(polyline
+					(pts
+						(xy 0 0)
+						(xy 0 -1.27)
+						(xy 1.27 -1.27)
+						(xy 0 -2.54)
+						(xy -1.27 -1.27)
+						(xy 0 -1.27)
+					)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+			)
+			(symbol "GND_1_1"
+				(pin power_in line
+					(at 0 0 270)
+					(length 0)
+					(name "~"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "1"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+			)
+			(embedded_fonts no)
+		)
+	)
+	(no_connect (at 66.04 71.12) (uuid "221501e9-2229-5a34-8cc8-b10bcb178b22"))
+	(no_connect (at 88.9 76.2) (uuid "46bd6522-0f4f-5e17-bd7b-cd17bf369b48"))
+	(wire (pts (xy 88.9 71.12) (xy 91.44 71.12)) (stroke (width 0) (type default)) (uuid "8f6c7e0e-1df8-5d9b-9a1b-24ece3b958ee"))
+	(wire (pts (xy 88.9 68.58) (xy 91.44 68.58)) (stroke (width 0) (type default)) (uuid "4ba1c78f-af10-5785-9af5-a737d9483bc6"))
+	(wire (pts (xy 88.9 73.66) (xy 91.44 73.66)) (stroke (width 0) (type default)) (uuid "f41d6733-c6cf-54c6-a74d-53f2900b65f0"))
+	(wire (pts (xy 88.9 63.5) (xy 91.44 63.5)) (stroke (width 0) (type default)) (uuid "c49c4fe8-88a8-57ca-b1f8-8136bb2b7169"))
+	(wire (pts (xy 132.08 63.5) (xy 132.08 66.04)) (stroke (width 0) (type default)) (uuid "528d1131-c529-50eb-ae01-69f4a75f40a5"))
+	(wire (pts (xy 144.78 63.5) (xy 144.78 66.04)) (stroke (width 0) (type default)) (uuid "74f5689b-2275-57e1-b2b9-2eb37779afea"))
+	(wire (pts (xy 284.48 48.26) (xy 304.8 48.26)) (stroke (width 0) (type default)) (uuid "7c89bcca-1fb4-5fa7-abeb-959eb03cc02c"))
+	(wire (pts (xy 284.48 50.8) (xy 287.02 50.8)) (stroke (width 0) (type default)) (uuid "b1a57ce5-5d84-507a-a2ef-a30ef4769708"))
+	(wire (pts (xy 284.48 53.34) (xy 287.02 53.34)) (stroke (width 0) (type default)) (uuid "988b38eb-8d46-5153-a7c0-d40819e2f429"))
+	(wire (pts (xy 284.48 83.82) (xy 297.18 83.82)) (stroke (width 0) (type default)) (uuid "7004cd99-f76c-5451-8bfd-eca1b8d06307"))
+	(wire (pts (xy 284.48 86.36) (xy 287.02 86.36)) (stroke (width 0) (type default)) (uuid "aa9e5fda-2fec-5b7e-8187-1ffec7d00084"))
+	(wire (pts (xy 322.58 99.06) (xy 322.58 101.6)) (stroke (width 0) (type default)) (uuid "b0d76202-3bb3-5f9f-8f3c-75030f3761a1"))
+	(wire (pts (xy 73.66 86.36) (xy 76.2 86.36)) (stroke (width 0) (type default)) (uuid "4832ef4e-b230-51d4-b0cf-6dbbb964671c"))
+	(rectangle (start 20.32 25.4) (end 182.88 116.84) (stroke (width 0.254) (type dash) (color 0 72 132 1)) (fill (type none)) (uuid "a4526903-a23a-5259-9f5e-6abe986b8c98"))
+	(rectangle (start 185.42 25.4) (end 381 116.84) (stroke (width 0.254) (type dash) (color 0 72 132 1)) (fill (type none)) (uuid "3937acca-3f97-53d8-93bc-6a6057aaca86"))
+	(text "SWD: ARM Cortex 10-pin 1.27 mm (Samtec FTSH-105-01-L-DV-K)" (exclude_from_sim no) (at 21.59 26.67 0) (effects (font (size 1.5 1.5) (bold yes)) (justify left top)) (uuid "6fd370f4-83ee-56a5-b081-f1f41f94faa7"))
+	(text "Pin 1 VTref = +3V3_MAIN (probe level sense only, probe does not power the board).\nPin 6 SWO = PB3, pin 10 nRESET = NRST, pin 7 key, pin 8 TDI not used." (exclude_from_sim no) (at 22.86 101.6 0) (effects (font (size 1.27 1.27)) (justify left top)) (uuid "3bbb8054-2723-55b9-9e5f-852e89c5508c"))
+	(text "DEBUG UART + BOOTLOADER JUMPER" (exclude_from_sim no) (at 186.69 26.67 0) (effects (font (size 1.5 1.5) (bold yes)) (justify left top)) (uuid "15f54c9a-d13b-58ad-8fd9-42de8842b3f3"))
+	(text "J702: USART3 (PC4 TX / PC5 RX), optional second debug console.\nJP701 + reset = ROM bootloader (USART / USB DFU) for recovery." (exclude_from_sim no) (at 187.96 101.6 0) (effects (font (size 1.27 1.27)) (justify left top)) (uuid "3ed16c7d-a4dc-56a7-82c0-30e8b80a8348"))
+	(text "DESIGN NOTES - DEBUG_PROGRAMMING\n1. Standard ARM 10-pin Cortex debug pinout (ST-LINK V3 / J-Link with 1.27 mm cable).\n2. SWD pins PA13/PA14 are reserved (never reused as GPIO).\n3. Programming test points: TP701 SWDIO, TP702 SWCLK, TP703 BOOT0, TP301 NRST (sheet 03)." (exclude_from_sim no) (at 20.32 124.46 0) (effects (font (size 1.27 1.27)) (justify left top)) (uuid "5093df80-08cd-5dff-9a0d-9ff058e5d1fa"))
+	(hierarchical_label "SWDIO" (shape bidirectional) (at 91.44 71.12 0) (fields_autoplaced yes) (effects (font (size 1.27 1.27)) (justify left)) (uuid "86dea3b7-950f-5055-9c31-840dc03488a9"))
+	(hierarchical_label "SWCLK" (shape input) (at 91.44 68.58 0) (fields_autoplaced yes) (effects (font (size 1.27 1.27)) (justify left)) (uuid "001ee3f7-e600-5e90-ad25-fff42bee4641"))
+	(hierarchical_label "SWO" (shape output) (at 91.44 73.66 0) (fields_autoplaced yes) (effects (font (size 1.27 1.27)) (justify left)) (uuid "8074aea9-eb41-5ffe-ad33-2d15fd27f92d"))
+	(hierarchical_label "NRST" (shape bidirectional) (at 91.44 63.5 0) (fields_autoplaced yes) (effects (font (size 1.27 1.27)) (justify left)) (uuid "b066e418-20c7-5ca4-86af-b111f42cc673"))
+	(hierarchical_label "SWDIO" (shape bidirectional) (at 132.08 66.04 270) (fields_autoplaced yes) (effects (font (size 1.27 1.27)) (justify right)) (uuid "91143c0c-f7ab-5893-8bac-7aa0914238df"))
+	(hierarchical_label "SWCLK" (shape input) (at 144.78 66.04 270) (fields_autoplaced yes) (effects (font (size 1.27 1.27)) (justify right)) (uuid "9ac0dc78-c6a6-5e2a-9a2d-19da720992e9"))
+	(hierarchical_label "DBG_UART_TX" (shape input) (at 287.02 50.8 0) (fields_autoplaced yes) (effects (font (size 1.27 1.27)) (justify left)) (uuid "f202ecc2-3531-5421-88d9-4a30e4319a0e"))
+	(hierarchical_label "DBG_UART_RX" (shape output) (at 287.02 53.34 0) (fields_autoplaced yes) (effects (font (size 1.27 1.27)) (justify left)) (uuid "1ab19f4e-8944-531a-aabf-9865ff3993ab"))
+	(hierarchical_label "BOOT0" (shape output) (at 287.02 86.36 0) (fields_autoplaced yes) (effects (font (size 1.27 1.27)) (justify left)) (uuid "8df051cf-72f6-551d-8e10-d59dc146e50b"))
+	(hierarchical_label "BOOT0" (shape output) (at 322.58 101.6 270) (fields_autoplaced yes) (effects (font (size 1.27 1.27)) (justify right)) (uuid "4a0bcd1a-fb1a-5127-981c-91d5ada9ea11"))
+	(symbol (lib_id "Connector:Conn_ARM_JTAG_SWD_10") (at 76.2 71.12 0) (unit 1) (exclude_from_sim no) (in_bom yes) (on_board yes) (dnp no) (uuid "5409a5c6-e621-5e2b-8902-9a4a61c4779b")
+		(property "Reference" "J701" (at 66.04 54.61 0) (effects (font (size 1.27 1.27)) (justify right)))
+		(property "Value" "SWD" (at 66.04 88.9 0) (effects (font (size 1.27 1.27)) (justify right)))
+		(property "Footprint" "Connector_PinHeader_1.27mm:PinHeader_2x05_P1.27mm_Vertical_SMD" (at 66.04 91.44 0) (effects (font (size 1.27 1.27)) (justify right) (hide yes)))
+		(property "Datasheet" "https://suddendocs.samtec.com/catalog_english/ftsh_smt.pdf" (at 66.04 91.44 0) (effects (font (size 1.27 1.27)) (justify right) (hide yes)))
+		(property "Description" "Cortex Debug Connector, standard ARM Cortex-M SWD and JTAG interface" (at 66.04 91.44 0) (effects (font (size 1.27 1.27)) (justify right) (hide yes)))
+		(property "Manufacturer" "Samtec" (at 66.04 91.44 0) (effects (font (size 1.27 1.27)) (justify right) (hide yes)))
+		(property "MPN" "FTSH-105-01-L-DV-K" (at 66.04 91.44 0) (effects (font (size 1.27 1.27)) (justify right) (hide yes)))
+		(property "Spec" "2x5 1.27 mm SMT header, keyed, ARM Cortex debug pinout" (at 66.04 91.44 0) (effects (font (size 1.27 1.27)) (justify right) (hide yes)))
+		(pin "7" (uuid "ff5562ee-91b8-55f7-b1e9-de154ddf4d70"))
+		(pin "9" (uuid "998da034-a40f-53ac-92d3-a4ba109b5321"))
+		(pin "1" (uuid "b9d5f8e9-bd96-5d52-9691-2e1fa2a57a0a"))
+		(pin "3" (uuid "a4407538-17fa-527a-a0e0-99bdbf43eb9a"))
+		(pin "5" (uuid "58b44976-b698-5afd-80d2-483fe63c046d"))
+		(pin "10" (uuid "8c91f72b-1ea8-5b70-8d87-4f4ce0c0c146"))
+		(pin "4" (uuid "4c995576-a68e-5683-9bfa-b6ad999b0b16"))
+		(pin "2" (uuid "873c8026-3f94-5334-8d36-12d994b83260"))
+		(pin "6" (uuid "3ae90fa6-30d2-5963-afa1-43fef5f8bf22"))
+		(pin "8" (uuid "e3f0a76f-edfe-5dbe-8171-1892d604f6a1"))
+		(instances (project "CubeSat_OBC" (path "/9657e8c2-9ab1-5aff-80b0-148c1676970c/ab18611f-5e61-55d9-a795-513a02125b67" (reference "J701") (unit 1))))
+	)
+	(symbol (lib_id "power:+3V3") (at 76.2 55.88 0) (unit 1) (exclude_from_sim no) (in_bom no) (on_board no) (dnp no) (uuid "5bb2a88e-1fdb-505f-a487-9b3d0ffc38de")
+		(property "Reference" "#PWR801" (at 76.2 55.88 0) (effects (font (size 1.27 1.27)) (hide yes)))
+		(property "Value" "+3V3_MAIN" (at 76.2 52.68 0) (effects (font (size 1.27 1.27))))
+		(property "Footprint" "" (at 76.2 55.22 0) (effects (font (size 1.27 1.27)) (hide yes)))
+		(property "Datasheet" "" (at 76.2 55.22 0) (effects (font (size 1.27 1.27)) (hide yes)))
+		(property "Description" "Power symbol creates a global label with name \\\"+3V3\\\"" (at 76.2 55.22 0) (effects (font (size 1.27 1.27)) (hide yes)))
+		(pin "1" (uuid "a685fda1-8fbd-5afb-aa88-af5ec7eba15e"))
+		(instances (project "CubeSat_OBC" (path "/9657e8c2-9ab1-5aff-80b0-148c1676970c/ab18611f-5e61-55d9-a795-513a02125b67" (reference "#PWR801") (unit 1))))
+	)
+	(symbol (lib_id "power:GND") (at 73.66 86.36 0) (unit 1) (exclude_from_sim no) (in_bom no) (on_board no) (dnp no) (uuid "17ab25d7-11cc-52e9-b203-2f04126167f0")
+		(property "Reference" "#PWR803" (at 73.66 86.36 0) (effects (font (size 1.27 1.27)) (hide yes)))
+		(property "Value" "GND" (at 73.66 90.76 0) (effects (font (size 1.27 1.27))))
+		(property "Footprint" "" (at 73.66 93.3 0) (effects (font (size 1.27 1.27)) (hide yes)))
+		(property "Datasheet" "" (at 73.66 93.3 0) (effects (font (size 1.27 1.27)) (hide yes)))
+		(property "Description" "Power symbol creates a global label with name \\\"GND\\\" , ground" (at 73.66 93.3 0) (effects (font (size 1.27 1.27)) (hide yes)))
+		(pin "1" (uuid "e62082a8-4ba4-5eda-9ae8-4697decc5523"))
+		(instances (project "CubeSat_OBC" (path "/9657e8c2-9ab1-5aff-80b0-148c1676970c/ab18611f-5e61-55d9-a795-513a02125b67" (reference "#PWR803") (unit 1))))
+	)
+	(symbol (lib_id "Connector:TestPoint") (at 132.08 63.5 0) (unit 1) (exclude_from_sim no) (in_bom no) (on_board yes) (dnp no) (uuid "4117f916-9817-586a-9442-e53991c2faec")
+		(property "Reference" "TP701" (at 133.985 60.96 0) (effects (font (size 1.27 1.27)) (justify left)))
+		(property "Value" "SWDIO" (at 133.985 62.23 0) (effects (font (size 1.27 1.27)) (justify left) (hide yes)))
+		(property "Footprint" "TestPoint:TestPoint_Pad_D1.5mm" (at 133.985 64.77 0) (effects (font (size 1.27 1.27)) (justify left) (hide yes)))
+		(property "Datasheet" "" (at 133.985 64.77 0) (effects (font (size 1.27 1.27)) (justify left) (hide yes)))
+		(property "Description" "test point" (at 133.985 64.77 0) (effects (font (size 1.27 1.27)) (justify left) (hide yes)))
+		(property "Spec" "1.5 mm round SMD test pad (no part to buy)" (at 133.985 64.77 0) (effects (font (size 1.27 1.27)) (justify left) (hide yes)))
+		(property "Manufacturer" "-" (at 133.985 64.77 0) (effects (font (size 1.27 1.27)) (justify left) (hide yes)))
+		(property "MPN" "-" (at 133.985 64.77 0) (effects (font (size 1.27 1.27)) (justify left) (hide yes)))
+		(pin "1" (uuid "cfb3d9c3-d529-579f-9639-6a29424f888e"))
+		(instances (project "CubeSat_OBC" (path "/9657e8c2-9ab1-5aff-80b0-148c1676970c/ab18611f-5e61-55d9-a795-513a02125b67" (reference "TP701") (unit 1))))
+	)
+	(symbol (lib_id "Connector:TestPoint") (at 144.78 63.5 0) (unit 1) (exclude_from_sim no) (in_bom no) (on_board yes) (dnp no) (uuid "a8d66244-2e3d-5a31-bdcb-9b4f21c78a64")
+		(property "Reference" "TP702" (at 146.685 60.96 0) (effects (font (size 1.27 1.27)) (justify left)))
+		(property "Value" "SWCLK" (at 146.685 62.23 0) (effects (font (size 1.27 1.27)) (justify left) (hide yes)))
+		(property "Footprint" "TestPoint:TestPoint_Pad_D1.5mm" (at 146.685 64.77 0) (effects (font (size 1.27 1.27)) (justify left) (hide yes)))
+		(property "Datasheet" "" (at 146.685 64.77 0) (effects (font (size 1.27 1.27)) (justify left) (hide yes)))
+		(property "Description" "test point" (at 146.685 64.77 0) (effects (font (size 1.27 1.27)) (justify left) (hide yes)))
+		(property "Spec" "1.5 mm round SMD test pad (no part to buy)" (at 146.685 64.77 0) (effects (font (size 1.27 1.27)) (justify left) (hide yes)))
+		(property "Manufacturer" "-" (at 146.685 64.77 0) (effects (font (size 1.27 1.27)) (justify left) (hide yes)))
+		(property "MPN" "-" (at 146.685 64.77 0) (effects (font (size 1.27 1.27)) (justify left) (hide yes)))
+		(pin "1" (uuid "cc401a92-7cf6-5401-81fc-f8496e9d5b11"))
+		(instances (project "CubeSat_OBC" (path "/9657e8c2-9ab1-5aff-80b0-148c1676970c/ab18611f-5e61-55d9-a795-513a02125b67" (reference "TP702") (unit 1))))
+	)
+	(symbol (lib_id "Connector_Generic:Conn_01x03") (at 279.4 50.8 0) (mirror y) (unit 1) (exclude_from_sim no) (in_bom yes) (on_board yes) (dnp no) (uuid "9be9cdf6-978f-58b1-8cba-1e1fcbfdb258")
+		(property "Reference" "J702" (at 287.02 41.91 0) (effects (font (size 1.27 1.27)) (justify left)))
+		(property "Value" "DBG_UART" (at 287.02 44.45 0) (effects (font (size 1.27 1.27)) (justify left)))
+		(property "Footprint" "Connector_PinHeader_2.54mm:PinHeader_1x03_P2.54mm_Vertical" (at 287.02 46.99 0) (effects (font (size 1.27 1.27)) (justify left) (hide yes)))
+		(property "Datasheet" "~" (at 287.02 46.99 0) (effects (font (size 1.27 1.27)) (justify left) (hide yes)))
+		(property "Description" "Generic connector, single row, 01x03, script generated (kicad-library-utils/schlib/autogen/connector/)" (at 287.02 46.99 0) (effects (font (size 1.27 1.27)) (justify left) (hide yes)))
+		(property "Manufacturer" "Generic (Samtec TSW-103-07-G-S)" (at 287.02 46.99 0) (effects (font (size 1.27 1.27)) (justify left) (hide yes)))
+		(property "MPN" "TSW-103-07-G-S" (at 287.02 46.99 0) (effects (font (size 1.27 1.27)) (justify left) (hide yes)))
+		(property "Spec" "3-pin 2.54 mm header: 1 GND, 2 DBG_UART_TX (MCU out), 3 DBG_UART_RX (MCU in)" (at 287.02 46.99 0) (effects (font (size 1.27 1.27)) (justify left) (hide yes)))
+		(pin "1" (uuid "997ccd16-cf7e-5501-914d-1467d6b8fa8b"))
+		(pin "2" (uuid "b8f4e3f4-a74c-5108-b367-b74e82e69079"))
+		(pin "3" (uuid "02db8728-724c-5cc3-a89d-6d3a8fdfd95b"))
+		(instances (project "CubeSat_OBC" (path "/9657e8c2-9ab1-5aff-80b0-148c1676970c/ab18611f-5e61-55d9-a795-513a02125b67" (reference "J702") (unit 1))))
+	)
+	(symbol (lib_id "power:GND") (at 304.8 48.26 0) (unit 1) (exclude_from_sim no) (in_bom no) (on_board no) (dnp no) (uuid "7d780d67-dd11-5956-b739-30851c9f443f")
+		(property "Reference" "#PWR804" (at 304.8 48.26 0) (effects (font (size 1.27 1.27)) (hide yes)))
+		(property "Value" "GND" (at 304.8 52.66 0) (effects (font (size 1.27 1.27))))
+		(property "Footprint" "" (at 304.8 55.2 0) (effects (font (size 1.27 1.27)) (hide yes)))
+		(property "Datasheet" "" (at 304.8 55.2 0) (effects (font (size 1.27 1.27)) (hide yes)))
+		(property "Description" "Power symbol creates a global label with name \\\"GND\\\" , ground" (at 304.8 55.2 0) (effects (font (size 1.27 1.27)) (hide yes)))
+		(pin "1" (uuid "57156f9e-44d6-53ed-9f83-69364fc6e793"))
+		(instances (project "CubeSat_OBC" (path "/9657e8c2-9ab1-5aff-80b0-148c1676970c/ab18611f-5e61-55d9-a795-513a02125b67" (reference "#PWR804") (unit 1))))
+	)
+	(symbol (lib_id "Connector_Generic:Conn_01x02") (at 279.4 83.82 0) (mirror y) (unit 1) (exclude_from_sim no) (in_bom yes) (on_board yes) (dnp no) (uuid "59fc829d-d9f2-5dd0-b357-062d1d9b5d81")
+		(property "Reference" "JP701" (at 275.59 82.55 0) (effects (font (size 1.27 1.27)) (justify right)))
+		(property "Value" "BOOT0" (at 275.59 85.09 0) (effects (font (size 1.27 1.27)) (justify right)))
+		(property "Footprint" "Connector_PinHeader_2.54mm:PinHeader_1x02_P2.54mm_Vertical" (at 275.59 87.63 0) (effects (font (size 1.27 1.27)) (justify right) (hide yes)))
+		(property "Datasheet" "~" (at 275.59 87.63 0) (effects (font (size 1.27 1.27)) (justify right) (hide yes)))
+		(property "Description" "Generic connector, single row, 01x02, script generated (kicad-library-utils/schlib/autogen/connector/)" (at 275.59 87.63 0) (effects (font (size 1.27 1.27)) (justify right) (hide yes)))
+		(property "Manufacturer" "Generic (Samtec TSW-102-07-G-S + shunt)" (at 275.59 87.63 0) (effects (font (size 1.27 1.27)) (justify right) (hide yes)))
+		(property "MPN" "TSW-102-07-G-S" (at 275.59 87.63 0) (effects (font (size 1.27 1.27)) (justify right) (hide yes)))
+		(property "Spec" "2-pin header: shunt fitted = BOOT0 high = system bootloader" (at 275.59 87.63 0) (effects (font (size 1.27 1.27)) (justify right) (hide yes)))
+		(pin "1" (uuid "4f370180-20e1-5e5c-b78d-696971784a82"))
+		(pin "2" (uuid "9636177a-9acd-5c16-a1d4-54a0bf1617e8"))
+		(instances (project "CubeSat_OBC" (path "/9657e8c2-9ab1-5aff-80b0-148c1676970c/ab18611f-5e61-55d9-a795-513a02125b67" (reference "JP701") (unit 1))))
+	)
+	(symbol (lib_id "power:+3V3") (at 297.18 83.82 0) (unit 1) (exclude_from_sim no) (in_bom no) (on_board no) (dnp no) (uuid "6eaeeee9-a13d-5510-ba36-e660b3617eee")
+		(property "Reference" "#PWR805" (at 297.18 83.82 0) (effects (font (size 1.27 1.27)) (hide yes)))
+		(property "Value" "+3V3_MAIN" (at 297.18 80.62 0) (effects (font (size 1.27 1.27))))
+		(property "Footprint" "" (at 297.18 83.16 0) (effects (font (size 1.27 1.27)) (hide yes)))
+		(property "Datasheet" "" (at 297.18 83.16 0) (effects (font (size 1.27 1.27)) (hide yes)))
+		(property "Description" "Power symbol creates a global label with name \\\"+3V3\\\"" (at 297.18 83.16 0) (effects (font (size 1.27 1.27)) (hide yes)))
+		(pin "1" (uuid "fb05acb2-e26f-5eb0-b224-de0614b5752b"))
+		(instances (project "CubeSat_OBC" (path "/9657e8c2-9ab1-5aff-80b0-148c1676970c/ab18611f-5e61-55d9-a795-513a02125b67" (reference "#PWR805") (unit 1))))
+	)
+	(symbol (lib_id "Connector:TestPoint") (at 322.58 99.06 0) (unit 1) (exclude_from_sim no) (in_bom no) (on_board yes) (dnp no) (uuid "42a221cc-d823-59e3-ab74-0832679449cb")
+		(property "Reference" "TP703" (at 324.485 96.52 0) (effects (font (size 1.27 1.27)) (justify left)))
+		(property "Value" "BOOT0" (at 324.485 97.79 0) (effects (font (size 1.27 1.27)) (justify left) (hide yes)))
+		(property "Footprint" "TestPoint:TestPoint_Pad_D1.5mm" (at 324.485 100.33 0) (effects (font (size 1.27 1.27)) (justify left) (hide yes)))
+		(property "Datasheet" "" (at 324.485 100.33 0) (effects (font (size 1.27 1.27)) (justify left) (hide yes)))
+		(property "Description" "test point" (at 324.485 100.33 0) (effects (font (size 1.27 1.27)) (justify left) (hide yes)))
+		(property "Spec" "1.5 mm round SMD test pad (no part to buy)" (at 324.485 100.33 0) (effects (font (size 1.27 1.27)) (justify left) (hide yes)))
+		(property "Manufacturer" "-" (at 324.485 100.33 0) (effects (font (size 1.27 1.27)) (justify left) (hide yes)))
+		(property "MPN" "-" (at 324.485 100.33 0) (effects (font (size 1.27 1.27)) (justify left) (hide yes)))
+		(pin "1" (uuid "f95de5ed-1f5e-5d53-9698-f81b6150dc35"))
+		(instances (project "CubeSat_OBC" (path "/9657e8c2-9ab1-5aff-80b0-148c1676970c/ab18611f-5e61-55d9-a795-513a02125b67" (reference "TP703") (unit 1))))
+	)
+	(embedded_fonts no)
+)
