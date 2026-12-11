@@ -45,7 +45,7 @@ cp(os.path.join(E, "CubeSat_OBC.step"), os.path.join(H, "CubeSat_OBC.step"))
 cp(os.path.join(E, "CubeSat_OBC.net"), os.path.join(H, "CubeSat_OBC.net"))
 
 # firmware
-cptree(os.path.join(ROOT, "04_Firmware"), os.path.join(REL, "firmware"), skip=("build",))
+cptree(os.path.join(ROOT, "04_Firmware"), os.path.join(REL, "firmware"), skip=("build", "Debug", "Release", ".settings"))
 
 # documentation
 DOC = os.path.join(REL, "documentation")
@@ -96,7 +96,7 @@ cp(os.path.join(LIC, "CC-BY-4.0.txt"), os.path.join(DOC, "LICENSE"))
 cp(os.path.join(LIC, "CC-BY-4.0.txt"), os.path.join(IMG, "LICENSE"))
 
 with open(os.path.join(REL, ".gitignore"), "w", encoding="utf-8") as fh:
-    fh.write("*-backups/\n*.kicad_prl\nfp-info-cache\n*.lck\n_autosave-*\n__pycache__/\nfirmware/tests/build/\n")
+    fh.write("*-backups/\n*.kicad_prl\nfp-info-cache\n*.lck\n_autosave-*\n__pycache__/\nfirmware/tests/build/\nfirmware/Debug/\nfirmware/Release/\nfirmware/.settings/\n")
 
 # remove local machine paths from text files (privacy / portability); the design files themselves hold no absolute paths
 PAT = re.compile(r"[A-Za-z]:(\\\\|\\|/)Electronics_Engineering(\\\\|\\|/)")

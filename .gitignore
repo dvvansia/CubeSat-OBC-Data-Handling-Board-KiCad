@@ -5,3 +5,6 @@ fp-info-cache
 _autosave-*
 __pycache__/
 firmware/tests/build/
+firmware/Debug/
+firmware/Release/
+firmware/.settings/

@@ -7,7 +7,7 @@
  * Generated from 03_Engineering_Calculations/MCU_Pin_Allocation.md (checked against
  * ST DS10198 Tables 16-18). Keep the two in step: the schematic is drawn from the same table.
  *
- * STATUS: skeleton. Not compiled for the target and not run on hardware.
+ * STATUS: compiles for the STM32L476RG (STM32CubeIDE 2.3.0); not run on hardware.
  */
 #ifndef BOARD_PINS_H
 #define BOARD_PINS_H

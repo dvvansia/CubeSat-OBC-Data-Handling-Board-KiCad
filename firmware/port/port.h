@@ -4,9 +4,9 @@
  * @file port.h
  * @brief Thin hardware port layer. The drivers in src/ only call these functions, so they can be
  *        built on a PC against the mock in tests/ and on the target against port_stm32l4.c
- *        (to be written on top of STM32CubeL4 HAL/LL once the toolchain is set up).
+ *        (target/Src/port_stm32l4.c, on the STM32L4 HAL).
  *
- * STATUS: interface only. No target implementation yet.
+ * STATUS: target implementation compiles with STM32CubeIDE's GNU Arm toolchain; not run on hardware.
  */
 #ifndef PORT_H
 #define PORT_H
@@ -54,6 +54,9 @@ bool          port_can_receive(can_frame_t *f);
 /* ADC, returns raw 12-bit code */
 uint16_t port_adc_read(pin_t p);
 uint32_t port_vdda_mv(void);
+
+/* start-up: true when HSE + PLL came up (false = still on the 4 MHz MSI reset clock) */
+bool port_clock_ok(void);
 
 /* time */
 uint32_t port_millis(void);

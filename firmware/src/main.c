@@ -6,9 +6,9 @@
  *
  * Clock plan (Engineering_Calculations.md): HSE 16 MHz -> PLL -> SYSCLK 80 MHz, PCLK1/2 80 MHz;
  * PLLSAI1 -> 48 MHz USB; LSE 32.768 kHz (LSEDRV medium-high) for the internal RTC/LPUART.
- * System clock set-up belongs to the port layer (port_stm32l4.c, not written yet).
+ * System clock set-up is done by the port layer (target/Src/port_stm32l4.c) on first use.
  *
- * STATUS: skeleton. Not compiled for the target, not run on hardware. The self test prints a
+ * STATUS: skeleton. Compiles and links for the STM32L476RG in STM32CubeIDE 2.3.0; not run on hardware. The self test prints a
  * line per peripheral; those lines are what the bring-up test plan records as evidence.
  */
 #include "obc.h"
@@ -24,6 +24,7 @@ int main(void)
     board_gpio_init();
     uart_init_all();
     uart_printf(UART_DEBUG, "\r\nCubeSat OBC bring-up (skeleton firmware)\r\n");
+    report("HSE/PLL", port_clock_ok() ? PORT_OK : PORT_ERR);
     uart_printf(UART_DEBUG, "PGOOD %d  VIN %lu mV\r\n", power_good(), (unsigned long)vin_millivolts());
 
     report("SPI", spi_buses_init());

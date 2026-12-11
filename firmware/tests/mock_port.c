@@ -118,6 +118,7 @@ bool port_can_receive(can_frame_t *f) { (void)f; return false; }
 uint16_t mock_adc;
 uint16_t port_adc_read(pin_t p) { (void)p; return mock_adc; }
 uint32_t port_vdda_mv(void) { return 3300; }
+bool port_clock_ok(void) { return true; }
 static uint32_t ms;
 uint32_t port_millis(void) { return ms++; }
 void port_delay_ms(uint32_t d) { ms += d; }

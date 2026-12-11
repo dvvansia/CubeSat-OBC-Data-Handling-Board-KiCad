@@ -12,7 +12,7 @@ Date: 2026-12-11. KiCad 9.0.7, Freerouting 2.6.0 CLI. Educational design: not sp
 | 01_KiCad_Project | `CubeSat_OBC.kicad_pro`, root schematic, `Schematic/` (9 sub-sheets), routed `CubeSat_OBC.kicad_pcb`, preserved unrouted copy `CubeSat_OBC_unrouted.kicad_pcb`, project libraries (`${KIPRJMOD}` paths), `Manufacturing/` |
 | 02_Datasheets | 29 PDFs (local only, not in the release) |
 | 03_Engineering_Calculations | calculations, MCU pin allocation |
-| 04_Firmware | C firmware skeleton and host tests |
+| 04_Firmware | STM32CubeIDE project: C firmware, STM32L4 port layer, ST HAL, host tests |
 | 05_Documentation | interfaces, stack-up and routing review, test plan, limitations, component selection, datasheet references, index, ERC/DRC reports, Freerouting log, build scripts |
 | 06_Exports | schematic PDF, PCB PDFs, STEP, BOM CSV, netlist, renders, images |
 | 07_GitHub_Release | GitHub-ready folder (not published) |
@@ -63,7 +63,10 @@ RTC backup: about 15 min guaranteed worst case; 24 h not claimed.
 ## 10. Firmware
 
 Modules for GPIO, SPI, I²C, F-RAM, microSD, RTC, CAN, USB, UART, a bring-up `main.c` and host tests on a mock.
-**Not compiled**: no C runtime headers / ARM toolchain on this PC. Never run on hardware.
+Target port layer `port_stm32l4.c` on the ST HAL (80 MHz clock tree, USB 48 MHz, all buses, ADC, SysTick).
+**Compiles:** Debug and Release build in STM32CubeIDE 2.3.0 (bundled GCC 14.3.1) with 0 errors and 0 warnings; Release uses 22.5 KB flash and 6.6 KB RAM (2026-12-11).
+**Never run on hardware.** Host unit tests still not built (no host C compiler with runtime headers). I²C timing value
+and clock tree still to be compared with STM32CubeMX and measured (firmware README).
 
 ## 11. Exported files
 
@@ -81,7 +84,7 @@ no radiation mitigation, redundancy, external watchdog or latch-up protection.
 ## 13. Remaining tasks
 
 Hand-improve the buck loop, HSE crystal and SD bus layout; choose a fabricator and stack-up; match the mechanics to a
-CubeSat structure; compile the firmware; build and test a prototype against `Test_Plan.md`.
+CubeSat structure; add the USB device stack; build and test a prototype against `Test_Plan.md`.
 
 ---
 
@@ -97,20 +100,20 @@ CubeSat structure; compile the firmware; build and test a prototype against `Tes
 ## Created but not physically tested
 
 - The whole hardware design (no board made).
-- The firmware (not even compiled).
+- The firmware on hardware (it compiles, but nothing has been flashed or run).
 - All calculations (datasheet-based; assumptions marked).
 - The test plan: 46 hardware tests, all "Not run".
 
 ## Not completed
 
 - Hand-optimised layout of the buck converter, HSE crystal and microSD bus.
-- Firmware build and host unit-test run.
+- Firmware build: done 2026-12-11, 0 errors / 0 warnings. Host unit-test run: not done.
 - Fabricator stack-up and any controlled-impedance geometry.
 - 3D models for F101, D401, J401, J802.
 
 ## Requires your approval
 
-1. Installing a toolchain (Windows SDK or `arm-none-eabi-gcc` / STM32CubeIDE) to compile the firmware and run the host tests.
+1. A host C toolchain (Windows SDK or host GCC) to run the host unit tests. STM32CubeIDE is installed and builds the target firmware.
 2. A larger supercap or a coin cell if more than ~15 minutes of guaranteed RTC backup is needed.
 3. The CubeSat structure to match the outline and mounting holes to.
 4. Publishing `07_GitHub_Release` to GitHub (and choosing a licence).

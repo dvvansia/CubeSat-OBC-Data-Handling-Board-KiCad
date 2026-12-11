@@ -11,7 +11,8 @@ Project 06, CubeSat On-Board Computer & Data Handling Board, revision A (unbuilt
 | D-01 | Schematic ERC, all severities, no exclusions | 0 errors, 0 warnings | `05_Documentation/ERC_DRC/ERC_report.rpt` |
 | D-02 | Netlist against the MCU pin allocation table (340 pin-net pairs, 139 parts) | All OK | `verify_nets.py` output, `build_sch.sh` |
 | D-03 | PCB DRC with schematic parity, all severities, no exclusions (after Freerouting import and post-processing, 2026-12-11) | 0 violations, 0 unconnected items, 0 parity issues | `05_Documentation/ERC_DRC/DRC_report.rpt` |
-| D-04 | Firmware host unit tests (F-RAM / RTC / CAN timing / GPIO logic on a mock) | **Not run**: no C runtime headers on this PC | `04_Firmware/tests` |
+| D-04 | Firmware host unit tests (F-RAM / RTC / CAN timing / GPIO logic on a mock) | **Not run**: no host C compiler with runtime headers on this PC | `04_Firmware/tests` |
+| D-05 | Firmware target build in STM32CubeIDE 2.3.0 (GCC 14.3.1), Debug and Release, `-Wall -Wextra` (2026-12-11) | **Pass**: 0 errors, 0 warnings; Release 22 504 B text, 92 B data, 6 508 B bss | headless build log; `04_Firmware/README.md` |
 
 ## 1. Equipment
 

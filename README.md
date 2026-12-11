@@ -4,8 +4,8 @@ An educational 4-layer KiCad 9 design of an on-board computer for a small Earth-
 STM32L476RGT6. It is part of a spacecraft-electronics portfolio, together with a power distribution unit (PDU),
 a magnetometer interface board and an environmental/inertial multi-sensor board.
 
-> **Status: design only.** ERC and DRC are clean, but no board has been manufactured or tested, and the firmware has
-> not been compiled. This board is **not space qualified, not radiation tolerant and not flight ready.**
+> **Status: design only.** ERC and DRC are clean and the firmware compiles, but no board has been manufactured or
+> tested and the firmware has never run on hardware. This board is **not space qualified, not radiation tolerant and not flight ready.**
 
 ![3D render](images/CubeSat_OBC_3D_iso.png)
 
@@ -89,13 +89,15 @@ The MCU pin allocation (all 64 pins checked against the datasheet) is in
 | KiCad ERC, all severities, no exclusions | 0 errors, 0 warnings | [ERC_report.rpt](documentation/ERC_DRC/ERC_report.rpt) |
 | Netlist against the pin allocation table | 340 pin-to-net checks, all OK | [net_and_footprint_check.txt](documentation/ERC_DRC/net_and_footprint_check.txt) |
 | KiCad DRC with schematic parity, all severities, no exclusions | 0 violations, 0 unconnected, 0 parity issues | [DRC_report.rpt](documentation/ERC_DRC/DRC_report.rpt) |
-| Firmware build | not compiled (no toolchain installed) | [firmware/README.md](firmware/README.md) |
+| Firmware build | STM32CubeIDE 2.3.0, Debug + Release: 0 errors, 0 warnings; 22.5 KB flash (Release). Not run on hardware | [firmware/README.md](firmware/README.md) |
 | Hardware tests | none run: no board exists | [Test_Plan.md](documentation/Test_Plan.md) |
 
 ## Firmware
 
 `firmware/` is a bare-metal C skeleton with one module per interface (GPIO, SPI, I²C, F-RAM, microSD, RTC, CAN,
-USB, UART) behind a small port layer, plus host-side unit tests against a mock. It has not been compiled or run.
+USB, UART) behind a small port layer, plus host-side unit tests against a mock. `firmware/` is an STM32CubeIDE project:
+the port layer for the STM32L476RG is written on the ST HAL (included under `firmware/Drivers/` with ST's and Arm's
+licences). It builds with 0 errors and 0 warnings; it has not been run on a board.
 
 ## Known limitations
 
@@ -113,7 +115,7 @@ See [documentation/Design_Limitations.md](documentation/Design_Limitations.md). 
 - Hand-optimise the buck converter loop, crystal placement and SD bus, and re-run DRC.
 - Choose a fabricator and stack-up, then set any controlled-impedance geometry from their data.
 - Match the outline and mounting holes to the chosen CubeSat structure (e.g. PC/104 stack).
-- Build the firmware with STM32CubeIDE / arm-none-eabi-gcc and bring up a prototype against the test plan.
+- Add the USB device stack and bring up a prototype against the test plan.
 - Add an external watchdog, latch-up protected supply switches and memory EDAC for a more flight-like design.
 - Decide whether a larger supercap or a coin cell is needed for longer RTC backup.
 
@@ -125,13 +127,14 @@ See [documentation/Design_Limitations.md](documentation/Design_Limitations.md). 
 | Firmware and build scripts | [MIT](firmware/LICENSE) |
 | Documentation and images | [CC BY 4.0](documentation/LICENSE) |
 
-Details and third-party notes (KiCad libraries, datasheets): [LICENSE.md](LICENSE.md).
+ST HAL and CMSIS sources in `firmware/Drivers/` keep their own licences (BSD-3-Clause, Apache-2.0).
+Details and third-party notes (KiCad libraries, ST/Arm drivers, datasheets): [LICENSE.md](LICENSE.md).
 
 ## Repository layout
 
 ```
 hardware/        KiCad 9 project (open CubeSat_OBC.kicad_pro), project libraries, STEP, Manufacturing/
-firmware/        C firmware skeleton and host tests
+firmware/        STM32CubeIDE firmware project, ST HAL, host tests
 documentation/   calculations, pin allocation, interfaces, stack-up, test plan, limitations, PDFs, ERC/DRC reports, build scripts
 datasheets/      links to the manufacturer datasheets
 images/          renders, schematic and PCB images, architecture diagram

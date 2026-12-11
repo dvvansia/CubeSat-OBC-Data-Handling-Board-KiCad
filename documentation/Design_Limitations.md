@@ -7,7 +7,7 @@ and no board has been manufactured or tested. Everything below is known at the e
 
 - ERC (0 errors, 0 warnings) and DRC (0 violations, 0 unconnected, 0 schematic-parity issues, no exclusions) only show
   that the design is consistent with itself and with the rules set in KiCad. They do not prove the circuit works.
-- The firmware has **not been compiled**: this PC has no Windows SDK C headers and no `arm-none-eabi-gcc`.
+- The firmware **compiles** (STM32CubeIDE 2.3.0, 0 errors / 0 warnings) but has **never run on hardware**. The host unit tests are not built (no host C runtime headers). The I²C TIMINGR value was worked by hand and the USB device stack is not added.
   Installing a toolchain needs approval. It has never run on hardware.
 - All 46 hardware tests in `Test_Plan.md` are "Not run" (only the software design checks D-01 to D-03 have results).
 - Datasheet values marked **assumption** or **estimate** in the calculations (microSD write current, stray capacitance,
